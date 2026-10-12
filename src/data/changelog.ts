@@ -111,7 +111,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程质量 —— 面向“可复现”的承诺',
         items: [
-          { text: '自动化测试 2965 项，逐文件隔离回归，保证每次改动可追溯。' },
+          { text: '自动化测试 2991 项，逐文件隔离回归，保证每次改动可追溯。' },
           { text: '冻结守卫：图表结构 / 主题令牌 / 图标资产均有守卫，防止静默回归。' },
           { text: '发布链：许可头、第三方清单、模型来源与校验值齐备。' },
         ],
@@ -208,7 +208,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程品質 —— 面向「可重現」的承諾',
         items: [
-          { text: '自動化測試 2965 項，逐檔案隔離回歸，保證每次改動可追溯。' },
+          { text: '自動化測試 2991 項，逐檔案隔離回歸，保證每次改動可追溯。' },
           { text: '凍結守護：圖表結構 / 主題代幣 / 圖示資產均有守護，防止靜默回歸。' },
           { text: '發布鏈：許可頭、第三方清單、模型來源與校驗值齊備。' },
         ],
@@ -305,7 +305,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'Engineering quality — a commitment to reproducibility',
         items: [
-          { text: '2965 automated tests, per-file isolated regression, ensuring every change is traceable.' },
+          { text: '2991 automated tests, per-file isolated regression, ensuring every change is traceable.' },
           { text: 'Freeze guards: chart structure / theme tokens / icon assets all guarded against silent regressions.' },
           { text: 'Release chain: license headers, third-party list, model sources and checksums all in place.' },
         ],
@@ -402,7 +402,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '엔지니어링 품질 —— “재현 가능”에 대한 약속',
         items: [
-          { text: '자동화 테스트 2965개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
+          { text: '자동화 테스트 2991개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
           { text: '프리즈 가드: 차트 구조 / 테마 토큰 / 아이콘 자산 모두 가드가 있어 침묵 회귀를 방지합니다.' },
           { text: '릴리스 체인: 라이선스 헤더, 제3자 목록, 모델 출처와 체크섬이 모두 갖춰져 있습니다.' },
         ],
@@ -499,7 +499,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'エンジニアリング品質 —— 「再現可能」への約束',
         items: [
-          { text: '自動化テスト 2965 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
+          { text: '自動化テスト 2991 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
           { text: 'フリーズガード：チャート構造 / テーマトークン / アイコンアセットすべてにガードを設け、サイレントリグレッションを防止。' },
           { text: 'リリースチェーン：ライセンスヘッダー、サードパーティリスト、モデルの出所とチェックサムがすべて整っている。' },
         ],
