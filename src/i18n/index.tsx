@@ -49,7 +49,7 @@ const dict = {
       common: '纯 CPU ONNX 推理 · 30 分钟长录音约 196 秒分析 · 峰值内存 < 140MB',
       engines: [
         { name: 'pYIN', role: '经典算法 · 概率化 YIN', acc: '20 cent 分辨率', use: '流式预览、实时分析' },
-        { name: 'SwiftF0', role: '深度神经模型 · 单音音高', acc: '90.2% HM 精度 · 9.2× 高倍实时', use: '9.5 万参轻量模型，弱设备首选' },
+        { name: 'SwiftF0', role: '深度神经模型 · 单音音高', acc: '91.8% HM（论文值·10 dB SNR） · 9.2× 高倍实时（本机实测）', use: '9.5 万参轻量模型，弱设备首选' },
         { name: 'RMVPE', role: '深度神经模型 · 复音人声', acc: '复音 / 嘈杂环境稳健', use: '复音音乐中稳健的人声基频估计' },
       ],
     },
@@ -60,7 +60,7 @@ const dict = {
       items: [
         {
           title: '三套 SOTA 音高引擎',
-          desc: 'pYIN（流式/实时，20 cent 分辨率）、SwiftF0（9.5 万参，9.2× 实时，90.2% HM 精度）、RMVPE（复音·嘈杂人声提取）按场景自由切换，纯 CPU ONNX 推理。',
+          desc: 'pYIN（流式/实时，20 cent 分辨率）、SwiftF0（9.5 万参，9.2× 实时为本机实测，91.8% HM 为论文值 @10 dB SNR）、RMVPE（复音·嘈杂人声提取）按场景自由切换，纯 CPU ONNX 推理。',
           tag: 'pYIN · SwiftF0 · RMVPE',
         },
         {
@@ -254,7 +254,7 @@ const dict = {
       common: '純 CPU ONNX 推理 · 30 分鐘長錄音約 196 秒分析 · 峰值記憶體 < 140MB',
       engines: [
         { name: 'pYIN', role: '經典演算法 · 機率化 YIN', acc: '20 cent 解析度', use: '串流預覽、即時分析' },
-        { name: 'SwiftF0', role: '深度神經模型 · 單音音高', acc: '90.2% HM 精度 · 9.2× 高倍即時', use: '9.5 萬參輕量模型，弱設備首選' },
+        { name: 'SwiftF0', role: '深度神經模型 · 單音音高', acc: '91.8% HM（論文值·10 dB SNR） · 9.2× 高倍即時（本機實測）', use: '9.5 萬參輕量模型，弱設備首選' },
         { name: 'RMVPE', role: '深度神經模型 · 複音人聲', acc: '複音 / 嘈雜環境穩健', use: '複音音樂中穩健的人聲基頻估計' },
       ],
     },
@@ -263,7 +263,7 @@ const dict = {
       title: '用科學，還原聲音裡被忽略的細節。',
       desc: '從 SOTA 音高引擎到專業級三欄工作台，每一個細節都為田野研究與學術寫作而設計——不只為「看見」，更為「可引用、可重現」。',
       items: [
-        { title: '三套 SOTA 音高引擎', desc: 'pYIN（串流/即時，20 cent 解析度）、SwiftF0（9.5 萬參，9.2× 即時，90.2% HM 精度）、RMVPE（複音·嘈雜人聲提取）按場景自由切換，純 CPU ONNX 推理。', tag: 'pYIN · SwiftF0 · RMVPE' },
+        { title: '三套 SOTA 音高引擎', desc: 'pYIN（串流/即時，20 cent 解析度）、SwiftF0（9.5 萬參，9.2× 即時為本機實測，91.8% HM 為論文值 @10 dB SNR）、RMVPE（複音·嘈雜人聲提取）按場景自由切換，純 CPU ONNX 推理。', tag: 'pYIN · SwiftF0 · RMVPE' },
         { title: '單視窗三欄工作台', desc: '0.99 全新介面：左側分析導航 7 大視圖一鍵切換（已分析自動打勾）、中央畫布堆疊、右側檢查器即時讀數。三欄寬度、折疊、上次視圖——重啟即恢復工作現場。', tag: 'Workspace' },
         { title: 'core / full 雙包', desc: 'full 內建 AI 引擎與 FFmpeg、離線開箱即用；core 精簡約 1/6 體積、AI 組件按需下載。同一功能，按網路與儲存自選。', tag: 'Two Packages' },
         { title: '反量化連續音高', desc: '拋物線內插 + 期望值法輸出連續 Hz，忠實記錄微分音與滑音等細微差別。', tag: 'Microtone' },
@@ -415,7 +415,7 @@ const dict = {
       common: 'Pure-CPU ONNX inference · 30-min recording in ~196 s · peak memory < 140 MB',
       engines: [
         { name: 'pYIN', role: 'Classic algorithm · probabilistic YIN', acc: '20-cent resolution', use: 'Streaming preview, live analysis' },
-        { name: 'SwiftF0', role: 'Deep neural model · monophonic pitch', acc: '90.2% HM · 9.2× realtime', use: '95k-param lightweight model, ideal for weak devices' },
+        { name: 'SwiftF0', role: 'Deep neural model · monophonic pitch', acc: '91.8% HM (paper, 10 dB SNR) · 9.2× realtime (measured)', use: '95k-param lightweight model, ideal for weak devices' },
         { name: 'RMVPE', role: 'Deep neural model · polyphonic vocal', acc: 'Robust in polyphonic / noisy settings', use: 'Robust vocal pitch estimation in polyphonic music' },
       ],
     },
@@ -426,7 +426,7 @@ const dict = {
       items: [
         {
           title: 'Three SOTA pitch engines',
-          desc: 'pYIN (streaming/live, 20-cent resolution), SwiftF0 (95k params, 9.2× realtime, 90.2% HM) and RMVPE (polyphonic/noisy vocal) switch per scenario, all on pure-CPU ONNX.',
+          desc: 'pYIN (streaming/live, 20-cent resolution), SwiftF0 (95k params, 9.2× realtime measured locally, 91.8% HM reported in the paper at 10 dB SNR) and RMVPE (polyphonic/noisy vocal) switch per scenario, all on pure-CPU ONNX.',
           tag: 'pYIN · SwiftF0 · RMVPE',
         },
         {
@@ -609,7 +609,7 @@ const dict = {
       common: '순수 CPU ONNX 추론 · 30분 장시간 녹음 약 196초 분석 · 피크 메모리 < 140MB',
       engines: [
         { name: 'pYIN', role: '고전 알고리즘 · 확률화 YIN', acc: '20 cent 해상도', use: '스트리밍 미리보기, 실시간 분석' },
-        { name: 'SwiftF0', role: '딥 뉴럴 모델 · 단음 피치', acc: '90.2% HM 정확도 · 9.2× 고배 실시간', use: '9.5만 파라미터 경량 모델, 사양 낮은 기기의 첫 선택' },
+        { name: 'SwiftF0', role: '딥 뉴럴 모델 · 단음 피치', acc: '91.8% HM(논문 값·10 dB SNR) · 9.2× 고배 실시간(실측 값)', use: '9.5만 파라미터 경량 모델, 사양 낮은 기기의 첫 선택' },
         { name: 'RMVPE', role: '딥 뉴럴 모델 · 복음 보컬', acc: '복음 / 소음 환경에서 안정적', use: '복음 음악에서 안정적인 보컬 기본주파수 추정' },
       ],
     },
@@ -618,7 +618,7 @@ const dict = {
       title: '과학으로, 소리에 숨겨진 세부 사항을 복원합니다.',
       desc: 'SOTA 피치 코어부터 프로급 3패널 워크스페이스까지, 모든 세부 사항은 필드 연구와 학술 작성을 위해 설계되었습니다 — “보이는” 것을 넘어 “인용·재현 가능한” 것을 위해.',
       items: [
-        { title: '3개의 SOTA 피치 엔진', desc: 'pYIN(스트리밍/실시간, 20 cent 해상도), SwiftF0(9.5만 파라미터, 9.2× 실시간, 90.2% HM 정확도), RMVPE(복음·소음 보컬 추출)를 시나리오에 따라 자유롭게 전환, 순수 CPU ONNX 추론.', tag: 'pYIN · SwiftF0 · RMVPE 3종' },
+        { title: '3개의 SOTA 피치 엔진', desc: 'pYIN(스트리밍/실시간, 20 cent 해상도), SwiftF0(9.5만 파라미터, 9.2× 실시간은 실측 값, 91.8% HM은 논문 값 @10 dB SNR), RMVPE(복음·소음 보컬 추출)를 시나리오에 따라 자유롭게 전환, 순수 CPU ONNX 추론.', tag: 'pYIN · SwiftF0 · RMVPE 3종' },
         { title: '단일 창 3패널 워크스페이스', desc: '0.99 신규 인터페이스: 왼쪽 분석 내비게이션 7개 뷰 원클릭 전환(분석 완료 자동 체크), 중앙 캔버스 스택, 오른쪽 인스펙터 실시간 읽기값. 패널 너비, 접힘 상태, 마지막 뷰 — 재시작 시 작업 현장 그대로 복원.', tag: 'Workspace' },
         { title: 'core / full 듀얼 패키지', desc: 'full은 AI 엔진과 FFmpeg를 내장해 오프라인에서 바로 사용; core는 약 1/6 크기로 AI 구성 요소를 필요 시 다운로드합니다. 동일한 기능, 네트워크와 저장 공간에 따라 선택하세요.', tag: 'Two Packages' },
         { title: '탈양자화 연속 피치', desc: '파라볼라 보간 + 기댓값법으로 연속 Hz를 출력하여, 미세음과 글라이드 같은 미묘한 차이를 충실히 기록합니다.', tag: 'Microtone' },
@@ -775,7 +775,7 @@ const dict = {
       common: '純CPU ONNX推論 · 30分の長時間録音で約196秒の分析 · ピークメモリ < 140MB',
       engines: [
         { name: 'pYIN', role: '古典アルゴリズム · 確率化YIN', acc: '20 cent分解能', use: 'ストリーミングプレビュー、リアルタイム分析' },
-        { name: 'SwiftF0', role: '深層ニューラルモデル · 単音ピッチ', acc: '90.2% HM精度 · 9.2×ハイリアルタイム', use: '9.5万パラメータの軽量モデル、低スペックデバイスに最適' },
+        { name: 'SwiftF0', role: '深層ニューラルモデル · 単音ピッチ', acc: '91.8% HM（論文値·10 dB SNR） · 9.2×ハイリアルタイム（実測値）', use: '9.5万パラメータの軽量モデル、低スペックデバイスに最適' },
         { name: 'RMVPE', role: '深層ニューラルモデル · 複音ボーカル', acc: '複音 / ノイズ環境でも安定', use: 'ポリフォニック音楽における安定したボーカル基音推定' },
       ],
     },
@@ -784,7 +784,7 @@ const dict = {
       title: '科学で、音に隠された細部を取り戻す。',
       desc: 'SOTAピッチコアからプロ級3ペインワークスペースまで、すべての細部はフィールド研究と学術ライティングのために設計 —— 「見える」だけでなく「引用可能・再現可能」のために。',
       items: [
-        { title: '3つのSOTAピッチエンジン', desc: 'pYIN（ストリーミング/リアルタイム、20 cent分解能）、SwiftF0（9.5万パラメータ、9.2×リアルタイム、90.2% HM精度）、RMVPE（複音・ノイズの多いボーカル抽出）をシーンに応じて自由に切替、純CPU ONNX推論。', tag: 'pYIN · SwiftF0 · RMVPE 3種' },
+        { title: '3つのSOTAピッチエンジン', desc: 'pYIN（ストリーミング/リアルタイム、20 cent分解能）、SwiftF0（9.5万パラメータ、9.2×リアルタイムは実測値、91.8% HMは論文値 @10 dB SNR）、RMVPE（複音・ノイズの多いボーカル抽出）をシーンに応じて自由に切替、純CPU ONNX推論。', tag: 'pYIN · SwiftF0 · RMVPE 3種' },
         { title: '単一ウィンドウ3ペインワークスペース', desc: '0.99の新UI：左の分析ナビゲーションで7ビューをワンクリック切替（解析済みは自動チェック）、中央キャンバススタック、右のインスペクターでライブ読み取り。ペイン幅・折りたたみ状態・最終ビュー —— 再起動しても作業現場がそのまま復元。', tag: 'Workspace' },
         { title: 'core / full デュアルパッケージ', desc: 'full は AI エンジンと FFmpeg を内蔵しオフラインで即使えます；core は約 1/6 のサイズで AI コンポーネントを必要時にダウンロード。同じ機能を、ネットワークとストレージに応じて選択。', tag: 'Two Packages' },
         { title: 'デ量子化連続ピッチ', desc: '放物線補間 + 期待値法で連続 Hz を出力し、微分音やグリンドなどの細かな差を忠実に記録。', tag: 'Microtone' },
