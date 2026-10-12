@@ -138,7 +138,7 @@ const dict = {
       trust: [
         { n: '9', label: '大分析模块', tag: 'Analysis Modules' },
         { n: '9', label: '套学术主题', tag: 'Themes' },
-        { n: '5', label: '种界面语言', tag: '简体 / 繁體 / EN / 한국어 / 日本語' },
+        { n: '3', label: '种完整界面语言', tag: 'EN / 简体 / 繁體（한국어·日本語 部分覆盖，补齐中）' },
         { n: '2965', label: '项自动化测试', tag: 'Automated Tests' },
         { n: '5', label: '类安装形态', tag: 'Platforms' },
       ],
@@ -304,7 +304,7 @@ const dict = {
       omarchy: '率先支援 Omarchy',
       mods: ['波形', 'FFT', '語譜', '音高', '共振峰', '音色', '3D', '實時', 'AI'],
       testsLabel: '項自動化測試 · pytest',
-      trust: [ {n:'9',label:'大分析模組',tag:'Analysis Modules'}, {n:'9',label:'套學術主題',tag:'Themes'}, {n:'5',label:'種介面語言',tag:'簡體 / 繁體 / EN / 한국어 / 日本語'}, {n:'2965',label:'項自動化測試',tag:'Automated Tests'}, {n:'5',label:'類安裝形態',tag:'Platforms'} ],
+      trust: [ {n:'9',label:'大分析模組',tag:'Analysis Modules'}, {n:'9',label:'套學術主題',tag:'Themes'}, {n:'3',label:'種完整介面語言',tag:'EN / 簡體 / 繁體（한국어·日本語 部分覆蓋，補齊中）'}, {n:'2965',label:'項自動化測試',tag:'Automated Tests'}, {n:'5',label:'類安裝形態',tag:'Platforms'} ],
       flag: [
         { badge: '旗艦 01', title: '出版級出圖', hook: '論文裡能直接用的圖，答辯不用再修。', points: ['匯出與所見完全一致，SVG / PDF 向量 + PNG 點陣任選', '內建出版級字體與配色，中文與樂理符號不亂不糊', '自訂解析度與圖尺寸，直投 CSSCI / SCI', '一張圖配一份說明，圖表編號與註釋由它來管'], stats: [{ n: '6', l: '匯出格式' }, { n: '300', l: 'DPI 可調' }] },
         { badge: '旗艦 02', title: 'AI 釋圖', hook: '它以學術審稿人的視角，幫你讀頻譜。', points: ['自動辨識譜峰、泛音序列與共振峰結構，中文學術語境解釋', '給出可直接寫進論文的分析段落草稿，省一半文字工時', '雙語切換輸出，國際會議投稿不用自己翻', '可提示的研究建議，下一步看哪裡它會提醒'], stats: [{ n: '多', l: 'Provider 可選' }, { n: '30', l: 'AI 測試項' }] },
@@ -496,7 +496,7 @@ const dict = {
       trust: [
         { n: '9', label: 'analysis modules', tag: 'Analysis Modules' },
         { n: '9', label: 'academic themes', tag: 'Themes' },
-        { n: '5', label: 'interface languages', tag: '简体 / 繁體 / EN / 한국어 / 日本語' },
+        { n: '3', label: 'fully localized interface languages', tag: 'EN / 简体 / 繁體 (한국어·日本語 partial, being completed)' },
         { n: '2965', label: 'automated tests', tag: 'Automated Tests' },
         { n: '5', label: 'install types', tag: 'Platforms' },
       ],
@@ -662,7 +662,7 @@ const dict = {
       trust: [
         { n: '9', label: '대 분석 모듈', tag: 'Analysis Modules' },
         { n: '9', label: '종 학술 테마', tag: 'Themes' },
-        { n: '5', label: '종 인터페이스 언어', tag: '간체 / 번체 / EN / 한국어 / 日本語' },
+        { n: '3', label: '종 완전 현지화 언어', tag: 'EN / 간체 / 번체 (한국어·日本語는 부분 지원, 보충 중)' },
         { n: '2965', label: '개 자동화 테스트', tag: 'Automated Tests' },
         { n: '5', label: '종 설치 형태', tag: 'Platforms' },
       ],
@@ -828,7 +828,7 @@ const dict = {
       trust: [
         { n: '9', label: '大分析モジュール', tag: 'Analysis Modules' },
         { n: '9', label: '種の学術テーマ', tag: 'Themes' },
-        { n: '5', label: '種のインターフェース言語', tag: '簡体 / 繁体 / EN / 한국어 / 日本語' },
+        { n: '3', label: '種の完全対応言語', tag: 'EN / 簡体 / 繁体（韓国語・日本語は部分対応、整備中）' },
         { n: '2965', label: '件の自動化テスト', tag: 'Automated Tests' },
         { n: '5', label: '種のインストール形態', tag: 'Platforms' },
       ],
