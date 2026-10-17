@@ -418,7 +418,7 @@ function record(name, pass, details) {
       if (pass) details.push('第 18 节五语均为 tables（快捷键表）✓')
     }
   } catch (e) { pass = false; details.push(`FAIL: 解析 manual.ts 失败 — ${e.message}`) }
-  record('⑤ 帮助页结构（quickstart 14×5 · manual 19节×5 逐节一致）', pass, details)
+  record('⑤ 帮助页结构（quickstart 14×5 · manual 22节×5 逐节一致）', pass, details)
 }
 
 // ---- ⑥ changelog/products 五语一致性（S3-s4：changelog 补韩/日 · products 补韩/日） ----
