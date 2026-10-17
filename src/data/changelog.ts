@@ -75,7 +75,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '田野工作与元数据 —— 从采录到长期典藏',
         items: [
-          { text: '田野元数据导出（JSON / XML / CSV），字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等着录要素，正在对照核对中；支持自定义映射。' },
+          { text: '田野元数据导出（JSON / XML / CSV），字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等着录要素，字段级对照已完成并有机器校验闸守护；支持自定义映射。' },
           { text: '多轨工作流：轨身份色扩为 8 色内容色板（身份色与反馈色分家）；逐轨分析结果桥接任务中心。' },
           { text: '任务中心面板持久化：显隐与折叠态记忆。' },
           { text: '文件浏览器右键可直接「加入多轨」。' },
@@ -172,7 +172,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '田野工作與元資料 —— 從採錄到長期典藏',
         items: [
-          { text: '田野元資料匯出（JSON / XML / CSV），字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等著錄要素，正在對照核對中；支援自訂映射。' },
+          { text: '田野元資料匯出（JSON / XML / CSV），字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等著錄要素，欄位級對照已完成並有機器校驗閘守護；支援自訂映射。' },
           { text: '多軌工作流：軌身份色擴為 8 色內容色板（身份色與回饋色分家）；逐軌分析結果橋接任務中心。' },
           { text: '任務中心面板持久化：顯隱與折疊態記憶。' },
           { text: '檔案瀏覽器右鍵可直接「加入多軌」。' },
@@ -269,7 +269,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'Fieldwork & metadata — from capture to long-term archive',
         items: [
-          { text: 'Field metadata export (JSON / XML / CSV), fields are cross-checked against IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 and other cataloging elements; the alignment is in progress; custom mapping supported.' },
+          { text: 'Field metadata export (JSON / XML / CSV), fields are cross-checked against IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 and other cataloging elements; fields are mapped item by item, with machine-verified checks guarding the mapping; custom mapping supported.' },
           { text: 'Multi-track workflow: track identity colors expanded to an 8-color content palette (identity colors separated from feedback colors); per-track results bridge into the task center.' },
           { text: 'Task-center panel persistence: show/hide and collapse states remembered.' },
           { text: 'Right-click in the file browser to “add to multi-track” directly.' },
@@ -366,7 +366,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '필드워크와 메타데이터 —— 채록부터 장기 보존까지',
         items: [
-          { text: '필드 메타데이터 내보내기(JSON / XML / CSV), 필드는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 카탈로깅 요소를 참조하며, 대조 확인 진행 중입니다; 사용자 정의 매핑 지원.' },
+          { text: '필드 메타데이터 내보내기(JSON / XML / CSV), 필드는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 카탈로깅 요소를 참조하며, 필드별 대조를 완료했고 자동 검증으로 관리합니다; 사용자 정의 매핑 지원.' },
           { text: '멀티트랙 워크플로: 트랙 아이덴티티 색을 8색 콘텐츠 팔레트로 확장(아이덴티티 색과 피드백 색 분리); 트랙별 분석 결과를 작업 센터로 브리징.' },
           { text: '작업 센터 패널 영속화: 표시/숨김과 접힘 상태가 기억됩니다.' },
           { text: '파일 브라우저에서 우클릭으로 바로「멀티트랙에 추가」할 수 있습니다.' },
@@ -463,7 +463,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'フィールドワークとメタデータ —— 採録から長期アーカイブまで',
         items: [
-          { text: 'フィールドメタデータエクスポート（JSON / XML / CSV）、フィールドは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のカタログ要素を参照、対照確認は進行中；カスタムマッピング対応。' },
+          { text: 'フィールドメタデータエクスポート（JSON / XML / CSV）、フィールドは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のカタログ要素を参照し、項目ごとの対照は完了済みです（自動検証で管理）；カスタムマッピング対応。' },
           { text: 'マルチトラックワークフロー：トラックアイデンティティカラーを8色のコンテンツパレットに拡張（アイデンティティ色とフィードバック色を分離）；トラックごとの分析結果をタスクセンターへブリッジ。' },
           { text: 'タスクセンターパネルの永続化：表示/非表示と折りたたみ状態を記憶。' },
           { text: 'ファイルブラウザで右クリックして直接「マルチトラックに追加」。' },

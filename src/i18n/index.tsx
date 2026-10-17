@@ -23,7 +23,7 @@ const dict = {
       badge: '声音研究 · 可存档、可溯源 · 参考国际与中国档案元数据要素',
       slogan: '测度其所鸣，留证其所存。',
       subtitle:
-        'AcouScope（音析）是面向音乐学、声学与数字人文等研究领域的次世代声学分析引擎。无论你是研究古琴泛音的民族音乐学家、分析唱腔音高的声乐研究者，还是测量琴房混响的音频工程师，它都能把听觉上的直觉，转译成可量化、可引用、可复现的声学证据。导出字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元数据要素（字段对照核对中），支持自定义映射，让每一段录音都可长期存档、可溯源。三栏工作台让频谱、语谱与 3D 视图随开随用，研究整理一气呵成。',
+        'AcouScope（音析）是面向音乐学、声学与数字人文等研究领域的次世代声学分析引擎。无论你是研究古琴泛音的民族音乐学家、分析唱腔音高的声乐研究者，还是测量琴房混响的音频工程师，它都能把听觉上的直觉，转译成可量化、可引用、可复现的声学证据。导出字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元数据要素（四标准字段级对照已完成，机读校验在守），支持自定义映射，让每一段录音都可长期存档、可溯源。三栏工作台让频谱、语谱与 3D 视图随开随用，研究整理一气呵成。',
       cta1: '下载',
       cta2: '了解三套音高引擎',
       github: '在 GitHub 上查看',
@@ -33,7 +33,7 @@ const dict = {
     product: {
       label: '面向音乐与数字人文领域',
       title: '认识 AcouScope · 音析',
-      body: 'AcouScope 是面向音乐学、声学与数字人文等领域研究的专业声学分析软件，以严谨的学术态度，将声音的测量、分析与档案化融为一体——从课堂演示、田野采录，到论文配图与长期音档保存，皆能胜任。软件内置三套 SOTA 音高检测引擎（pYIN / SwiftF0 / RMVPE），可按研究场景灵活切换，仅凭 CPU 即可高效推理；其反量化连续音高技术，能够忠实还原微分音与滑音等细微差别；AI 释图与田野元数据导出，字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元数据要素（字段对照核对中），支持自定义映射，使分析图表清晰可信，让每段录音皆有据可查、可长期典藏。软件另提供 9 套主题与双语界面（简体中文 / 繁體中文 / English），兼顾学术研究的严谨与日常使用的舒适。',
+      body: 'AcouScope 是面向音乐学、声学与数字人文等领域研究的专业声学分析软件，以严谨的学术态度，将声音的测量、分析与档案化融为一体——从课堂演示、田野采录，到论文配图与长期音档保存，皆能胜任。软件内置三套 SOTA 音高检测引擎（pYIN / SwiftF0 / RMVPE），可按研究场景灵活切换，仅凭 CPU 即可高效推理；其反量化连续音高技术，能够忠实还原微分音与滑音等细微差别；AI 释图与田野元数据导出，字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元数据要素（四标准字段级对照已完成，机读校验在守），支持自定义映射，使分析图表清晰可信，让每段录音皆有据可查、可长期典藏。软件另提供 9 套主题与双语界面（简体中文 / 繁體中文 / English），兼顾学术研究的严谨与日常使用的舒适。',
       spectrum: '单窗口三栏工作台 · 三套音高引擎',
       quick: [
         { n: '3×', l: '音高引擎' },
@@ -85,7 +85,7 @@ const dict = {
         },
         {
           title: '参考国内外元数据要素的导出',
-          desc: '导出字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元数据要素（字段对照核对中），支持自定义映射；一键导出田野报告（JSON / XML / CSV）：档案编号、项目名称、传承人、采集时间、地区、类别、技术信息——让每段声音都有据可查、可长期存档、可溯源，直接提交期刊与档案馆。',
+          desc: '导出字段参考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元数据要素（四标准字段级对照已完成，机读校验在守），支持自定义映射；一键导出田野报告（JSON / XML / CSV）：档案编号、项目名称、传承人、采集时间、地区、类别、技术信息——让每段声音都有据可查、可长期存档、可溯源，直接提交期刊与档案馆。',
           tag: '元数据要素 · 自定义映射',
         },
         {
@@ -149,7 +149,7 @@ const dict = {
       rowPrec: '精度',
       rowUse: '适用场景',
       stdArchive: '参考的元数据要素',
-      stdArchiveNote: '字段对照核对中（不作符合性声明）',
+      stdArchiveNote: '四标准字段级对照已完成；闭集词表与标准全文一致性不作宣称',
       pitchEng: '音高引擎',
     },
     vision: {
@@ -228,7 +228,7 @@ const dict = {
       badge: '聲音研究 · 可儲存、可溯源 · 參考國際與中國檔案元資料要素',
       slogan: '測度其所鳴，留證其所存。',
       subtitle:
-        'AcouScope（音析）是面向音樂學、聲學與數位人文等研究領域的次世代聲學分析引擎。無論你是研究古琴泛音的民樂學者、分析唱腔音高的聲樂研究者，還是測量琴房混響的音訊工程師，它都能把聽覺上的直覺，轉譯成可量化、可引用、可重現的聲學證據。匯出字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元資料要素（字段對照核對中），支援自訂映射，讓每一段錄音都可長期儲存、可溯源。三欄工作台讓頻譜、語譜與 3D 視圖隨開隨用，研究整理一氣呵成。',
+        'AcouScope（音析）是面向音樂學、聲學與數位人文等研究領域的次世代聲學分析引擎。無論你是研究古琴泛音的民樂學者、分析唱腔音高的聲樂研究者，還是測量琴房混響的音訊工程師，它都能把聽覺上的直覺，轉譯成可量化、可引用、可重現的聲學證據。匯出字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元資料要素（四標準欄位級對照已完成，機讀校驗在守），支援自訂映射，讓每一段錄音都可長期儲存、可溯源。三欄工作台讓頻譜、語譜與 3D 視圖隨開隨用，研究整理一氣呵成。',
       cta1: '下載',
       cta2: '了解三套音高引擎',
       github: '在 GitHub 上檢視',
@@ -238,7 +238,7 @@ const dict = {
     product: {
       label: '面向音樂與數位人文領域',
       title: '認識 AcouScope · 音析',
-      body: 'AcouScope 是面向音樂學、聲學與數位人文等領域研究的專業聲學分析軟體，以嚴謹的學術態度，將聲音的測量、分析與檔案化融為一體——從課堂示範、田野採錄，到論文配圖與長期音檔保存，皆能勝任。軟體內建三套 SOTA 音高檢測引擎（pYIN / SwiftF0 / RMVPE），可按研究場景靈活切換，僅憑 CPU 即可高效推理；其反量化連續音高技術，能夠忠實還原微分音與滑音等細微差別；AI 釋圖與田野元資料匯出，字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元資料要素（字段對照核對中），支援自訂映射，使分析圖表清晰可信，讓每段錄音皆有據可查、可長期典藏。軟體另提供 9 套主題與雙語介面（簡體中文 / 繁體中文 / English），兼顧學術研究的嚴謹與日常使用的舒適。',
+      body: 'AcouScope 是面向音樂學、聲學與數位人文等領域研究的專業聲學分析軟體，以嚴謹的學術態度，將聲音的測量、分析與檔案化融為一體——從課堂示範、田野採錄，到論文配圖與長期音檔保存，皆能勝任。軟體內建三套 SOTA 音高檢測引擎（pYIN / SwiftF0 / RMVPE），可按研究場景靈活切換，僅憑 CPU 即可高效推理；其反量化連續音高技術，能夠忠實還原微分音與滑音等細微差別；AI 釋圖與田野元資料匯出，字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元資料要素（四標準欄位級對照已完成，機讀校驗在守），支援自訂映射，使分析圖表清晰可信，讓每段錄音皆有據可查、可長期典藏。軟體另提供 9 套主題與雙語介面（簡體中文 / 繁體中文 / English），兼顧學術研究的嚴謹與日常使用的舒適。',
       spectrum: '單視窗三欄工作台 · 三套音高引擎',
       quick: [
         { n: '3×', l: '音高引擎' },
@@ -268,7 +268,7 @@ const dict = {
         { title: 'core / full 雙包', desc: 'full 內建 AI 引擎與 FFmpeg、離線開箱即用；core 精簡約 1/6 體積、AI 組件按需下載。同一功能，按網路與儲存自選。', tag: 'Two Packages' },
         { title: '反量化連續音高', desc: '拋物線內插 + 期望值法輸出連續 Hz，忠實記錄微分音與滑音等細微差別。', tag: 'Microtone' },
         { title: '本地 AI 學術釋圖', desc: '右側一點「AI 釋圖」，連同取樣率、基頻、音分等數值上下文送入端側模型，串流生成學術釋讀，可連續追問——隱私不出機器，無網也能用。', tag: 'AI Insight' },
-        { title: '參考國內外元資料要素的匯出', desc: '匯出字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元資料要素（字段對照核對中），支援自訂映射；一鍵匯出田野報告（JSON / XML / CSV）：檔案編號、專案名稱、傳承人、採集時間、地區、類別、技術資訊——讓每段聲音都有據可查、可長期儲存、可溯源，直接提交期刊與檔案館。', tag: '元資料要素 · 自訂映射' },
+        { title: '參考國內外元資料要素的匯出', desc: '匯出字段參考 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等元資料要素（四標準欄位級對照已完成，機讀校驗在守），支援自訂映射；一鍵匯出田野報告（JSON / XML / CSV）：檔案編號、專案名稱、傳承人、採集時間、地區、類別、技術資訊——讓每段聲音都有據可查、可長期儲存、可溯源，直接提交期刊與檔案館。', tag: '元資料要素 · 自訂映射' },
         { title: '極限弱設備適配', desc: '免於 Python 執行環境設定：full 包內建 AI 引擎與 FFmpeg、裝好即離線；core 包精簡約 1/6、模型首次使用按需下載（含校驗）後可離線。配合向量化 DSP 與串流處理——田野無網、設備老舊，也能順暢分析 30 分鐘長錄音。', tag: '離線可用' },
       ],
     },
@@ -312,7 +312,7 @@ const dict = {
       rowPrec: '精度',
       rowUse: '適用場景',
       stdArchive: '參考的元資料要素',
-      stdArchiveNote: '欄位對照核對中（不作符合性聲明）',
+      stdArchiveNote: '四標準欄位級對照已完成；閉集詞表與標準全文的一致性不作宣稱',
       pitchEng: '音高引擎',
     },
     vision: {
@@ -389,7 +389,7 @@ const dict = {
       badge: 'Sound research · archivable & traceable · reference to international & Chinese archive metadata elements',
       slogan: 'Measure why it sounds, preserve why it endures.',
       subtitle:
-        'AcouScope is a next-generation acoustic analysis engine for research fields such as musicology, acoustics and the digital humanities. Whether you are an ethnomusicologist tracing a guqin’s harmonics, a vocal researcher analyzing a singer’s microtones, or an audio engineer measuring a room’s reverb, it turns your auditory intuition into measurable, citable, reproducible acoustic evidence. Exported fields reference metadata elements from IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 (field-by-field mapping under review), with custom mapping supported, so every recording stays archivable long-term and traceable. The three-pane workspace keeps spectrum, spectrogram and 3D views at hand, so analysis stays smooth and unbroken.',
+        'AcouScope is a next-generation acoustic analysis engine for research fields such as musicology, acoustics and the digital humanities. Whether you are an ethnomusicologist tracing a guqin’s harmonics, a vocal researcher analyzing a singer’s microtones, or an audio engineer measuring a room’s reverb, it turns your auditory intuition into measurable, citable, reproducible acoustic evidence. Exported fields reference metadata elements from IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 (field-by-field mapping complete, guarded by machine checks), with custom mapping supported, so every recording stays archivable long-term and traceable. The three-pane workspace keeps spectrum, spectrogram and 3D views at hand, so analysis stays smooth and unbroken.',
       cta1: 'Download',
       cta2: 'Explore three pitch engines',
       github: 'View on GitHub',
@@ -399,7 +399,7 @@ const dict = {
     product: {
       label: 'FOR MUSICOLOGY & DIGITAL HUMANITIES',
       title: 'Meet AcouScope',
-      body: 'AcouScope is a professional acoustic analysis application for research across musicology, acoustics and the digital humanities. With a rigorous, scholarly approach, it unites the measurement, analysis and archiving of sound — from classroom demonstration and fieldwork capture to publication figures and long-term audio preservation. Three SOTA pitch-detection engines (pYIN / SwiftF0 / RMVPE) switch flexibly by research scenario and run efficiently on CPU alone; its de-quantized continuous-pitch technology faithfully preserves the subtle nuances of microtones and glides; AI interpretation and field-metadata export reference metadata elements from IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 (field-by-field mapping under review), with custom mapping supported, making analysis figures clear and trustworthy and every recording traceable and durably storable. Nine themes and a bilingual interface (Simplified & Traditional Chinese / English) balance scholarly rigor with everyday comfort.',
+      body: 'AcouScope is a professional acoustic analysis application for research across musicology, acoustics and the digital humanities. With a rigorous, scholarly approach, it unites the measurement, analysis and archiving of sound — from classroom demonstration and fieldwork capture to publication figures and long-term audio preservation. Three SOTA pitch-detection engines (pYIN / SwiftF0 / RMVPE) switch flexibly by research scenario and run efficiently on CPU alone; its de-quantized continuous-pitch technology faithfully preserves the subtle nuances of microtones and glides; AI interpretation and field-metadata export reference metadata elements from IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 (field-by-field mapping complete, guarded by machine checks), with custom mapping supported, making analysis figures clear and trustworthy and every recording traceable and durably storable. Nine themes and a bilingual interface (Simplified & Traditional Chinese / English) balance scholarly rigor with everyday comfort.',
       spectrum: 'Single-window three-pane workspace · three pitch engines',
       quick: [
         { n: '3×', l: 'Pitch engines' },
@@ -451,7 +451,7 @@ const dict = {
         },
         {
           title: 'Export referencing international & Chinese metadata elements',
-          desc: 'Exported fields reference metadata elements from IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 (field-by-field mapping under review), with custom mapping supported; one-click field-report export (JSON / XML / CSV): archive no., project, informant, capture time, region, category, technical info — every recording verifiable, durable and traceable, ready for journals and archives.',
+          desc: 'Exported fields reference metadata elements from IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 (field-by-field mapping complete, guarded by machine checks), with custom mapping supported; one-click field-report export (JSON / XML / CSV): archive no., project, informant, capture time, region, category, technical info — every recording verifiable, durable and traceable, ready for journals and archives.',
           tag: 'Metadata elements · custom mapping',
         },
         {
@@ -507,7 +507,7 @@ const dict = {
       rowPrec: 'Accuracy',
       rowUse: 'Use case',
       stdArchive: 'Referenced metadata elements',
-      stdArchiveNote: 'Field-by-field mapping under review (no conformance claim)',
+      stdArchiveNote: 'Field-by-field mapping complete (no conformance claim on vocabularies or full text)',
       pitchEng: 'Pitch engines',
     },
     vision: {
@@ -583,7 +583,7 @@ const dict = {
     hero: {
       badge: '소리 연구 · 아카이빙 가능, 추적 가능 · 국제 및 중국 아카이브 메타데이터 요소 참조',
       slogan: '소리의 측정을 기록하고, 증거를 보존하다.',
-      subtitle: 'AcouScope는 음악학·음향학·디지털 휴머니티스 연구 분야를 위한 차세대 음향 분석 엔진입니다. 거금의 하모닉스를 연구하는 민족음악학자, 창법의 피치를 분석하는 성악 연구자, 연습실의 잔향을 측정하는 오디오 엔지니어든, 듣기 직관을 정량화·인용·재현 가능한 음향 증거로 번역합니다. 내보내기 필드는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 메타데이터 요소를 참조(필드 대조 확인 진행 중)하며 사용자 정의 매핑을 지원하여, 모든 녹음이 장기 아카이빙되고 추적 가능하게 합니다. 3패널 워크스페이스로 스펙트럼·스펙트로그램·3D 뷰를 언제든 열어, 연구 정리를 한 번에 끝냅니다.',
+      subtitle: 'AcouScope는 음악학·음향학·디지털 휴머니티스 연구 분야를 위한 차세대 음향 분석 엔진입니다. 거금의 하모닉스를 연구하는 민족음악학자, 창법의 피치를 분석하는 성악 연구자, 연습실의 잔향을 측정하는 오디오 엔지니어든, 듣기 직관을 정량화·인용·재현 가능한 음향 증거로 번역합니다. 내보내기 필드는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 메타데이터 요소를 참조(필드별 대조 완료, 자동 검증으로 관리)하며 사용자 정의 매핑을 지원하여, 모든 녹음이 장기 아카이빙되고 추적 가능하게 합니다. 3패널 워크스페이스로 스펙트럼·스펙트로그램·3D 뷰를 언제든 열어, 연구 정리를 한 번에 끝냅니다.',
       cta1: '다운로드',
       cta2: '3종 피치 엔진 보기',
       github: 'GitHub에서 보기',
@@ -593,7 +593,7 @@ const dict = {
     product: {
       label: '음악학과 디지털 휴머니티스를 위한',
       title: 'AcouScope를 만나다',
-      body: 'AcouScope는 음악학·음향학·디지털 휴머니티스 등 분야 연구를 위한 전문 음향 분석 소프트웨어로, 엄격한 학술 태도로 소리의 측정·분석·아카이빙을 하나로 통합합니다 — 강의실 데모, 필드 채록부터 논문 도표와 장기 음원 보존까지 모두 소화합니다. 소프트웨어에는 3개의 SOTA 피치 탐지 엔진(pYIN / SwiftF0 / RMVPE)이 내장되어 연구 시나리오에 따라 유연하게 전환되며, CPU만으로 고효율 추론이 가능합니다. 탈양자화 연속 피치 기술은 미세음과 글라이드 같은 미묘한 차이를 충실히 복원하고, AI 해석과 필드 메타데이터 내보내기는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 메타데이터 요소를 참조(필드 대조 확인 진행 중)하며 사용자 정의 매핑을 지원하여, 분석 차트가 명확하고 신뢰할 수 있게 하며 모든 녹음이 근거를 갖고 장기 보존되게 합니다. 소프트웨어는 9종 테마와 이중 언어 인터페이스(간체 중국어 / 번체 중국어 / English)를 제공하여, 학술 연구의 엄격함과 일상 사용의 편안함을 모두 챙깁니다.',
+      body: 'AcouScope는 음악학·음향학·디지털 휴머니티스 등 분야 연구를 위한 전문 음향 분석 소프트웨어로, 엄격한 학술 태도로 소리의 측정·분석·아카이빙을 하나로 통합합니다 — 강의실 데모, 필드 채록부터 논문 도표와 장기 음원 보존까지 모두 소화합니다. 소프트웨어에는 3개의 SOTA 피치 탐지 엔진(pYIN / SwiftF0 / RMVPE)이 내장되어 연구 시나리오에 따라 유연하게 전환되며, CPU만으로 고효율 추론이 가능합니다. 탈양자화 연속 피치 기술은 미세음과 글라이드 같은 미묘한 차이를 충실히 복원하고, AI 해석과 필드 메타데이터 내보내기는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 메타데이터 요소를 참조(필드별 대조 완료, 자동 검증으로 관리)하며 사용자 정의 매핑을 지원하여, 분석 차트가 명확하고 신뢰할 수 있게 하며 모든 녹음이 근거를 갖고 장기 보존되게 합니다. 소프트웨어는 9종 테마와 이중 언어 인터페이스(간체 중국어 / 번체 중국어 / English)를 제공하여, 학술 연구의 엄격함과 일상 사용의 편안함을 모두 챙깁니다.',
       spectrum: '단일 창 3패널 워크스페이스 · 3종 피치 엔진',
       quick: [
         { n: '3×', l: '피치 엔진' },
@@ -623,7 +623,7 @@ const dict = {
         { title: 'core / full 듀얼 패키지', desc: 'full은 AI 엔진과 FFmpeg를 내장해 오프라인에서 바로 사용; core는 약 1/6 크기로 AI 구성 요소를 필요 시 다운로드합니다. 동일한 기능, 네트워크와 저장 공간에 따라 선택하세요.', tag: 'Two Packages' },
         { title: '탈양자화 연속 피치', desc: '파라볼라 보간 + 기댓값법으로 연속 Hz를 출력하여, 미세음과 글라이드 같은 미묘한 차이를 충실히 기록합니다.', tag: 'Microtone' },
         { title: '로컬 AI 학술 해석', desc: '오른쪽에서 “AI 해석”을 클릭하면, 샘플링 레이트·기본주파수·센트 등 수치 컨텍스트를 기종 내 모델에 보내 학술 해석을 스트리밍 생성하며 연속으로 더 질문할 수 있습니다 — 개인정보는 기기를 벗어나지 않고, 오프라인에서도 사용 가능합니다.', tag: 'AI Insight' },
-        { title: '국내외 메타데이터 요소 참조 내보내기', desc: '내보내기 필드는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 메타데이터 요소를 참조(필드 대조 확인 진행 중)하며 사용자 정의 매핑을 지원합니다; 원클릭 필드 보고서 내보내기(JSON / XML / CSV): 아카이브 번호, 프로젝트명, 전승자, 채집 시간, 지역, 분류, 기술 정보 — 모든 소리가 근거를 갖고 장기 아카이빙·추적 가능하게 하며, 학술지와 아카이브에 바로 제출할 수 있습니다.', tag: '메타데이터 요소 · 사용자 정의 매핑' },
+        { title: '국내외 메타데이터 요소 참조 내보내기', desc: '내보내기 필드는 IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 등 메타데이터 요소를 참조(필드별 대조 완료, 자동 검증으로 관리)하며 사용자 정의 매핑을 지원합니다; 원클릭 필드 보고서 내보내기(JSON / XML / CSV): 아카이브 번호, 프로젝트명, 전승자, 채집 시간, 지역, 분류, 기술 정보 — 모든 소리가 근거를 갖고 장기 아카이빙·추적 가능하게 하며, 학술지와 아카이브에 바로 제출할 수 있습니다.', tag: '메타데이터 요소 · 사용자 정의 매핑' },
         { title: '극한 사양 낮은 기기 대응', desc: 'Python 실행 환경 설정 불필요: full 패키지는 AI 엔진과 FFmpeg를 내장해 설치 즉시 오프라인; core 패키지는 약 1/6 크기로 모델을 처음 사용할 때 필요 시 다운로드(검증 포함)한 뒤 오프라인으로 사용합니다. 벡터화 DSP와 스트리밍 처리로 필드에 네트워크가 없고 기기가 오래돼도 30분 장시간 녹음을 부드럽게 분석합니다.', tag: '오프라인 사용 가능' },
       ],
     },
@@ -673,7 +673,7 @@ const dict = {
       rowPrec: '정확도',
       rowUse: '적용 시나리오',
       stdArchive: '참조한 메타데이터 요소',
-      stdArchiveNote: '필드 대조 확인 진행 중(표준 관련 선언을 하지 않음)',
+      stdArchiveNote: '필드별 대조 완료(폐쇄 어휘·표준 전문에 대한 선언은 하지 않음)',
       pitchEng: '피치 엔진',
     },
     vision: {
@@ -749,7 +749,7 @@ const dict = {
     hero: {
       badge: '音の研究 · アーカイブ可能・トレーサブル · 国際および中国のアーカイブメタデータ要素を参考',
       slogan: '音の測定を記録し、証拠を保存する。',
-      subtitle: 'AcouScopeは音楽学・音響学・デジタル・ヒューマニティーズ研究のための次世代音響分析エンジンです。古琴のハーモニックを研究する民族音楽学者、歌唱法のピッチを分析する声楽研究者、練習室の残響を測定するオーディオエンジニア——いずれも聴覚の直感を、計測可能・引用可能・再現可能な音響証拠に変換します。エクスポートフィールドは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のメタデータ要素を参考（フィールド対照確認は進行中）、カスタムマッピングに対応し、すべての録音を長期アーカイブ・トレーサブルにします。3ペインワークスペースでスペクトル・スペクトログラム・3Dビューをいつでも開け、研究の整理を一気通貫で。',
+      subtitle: 'AcouScopeは音楽学・音響学・デジタル・ヒューマニティーズ研究のための次世代音響分析エンジンです。古琴のハーモニックを研究する民族音楽学者、歌唱法のピッチを分析する声楽研究者、練習室の残響を測定するオーディオエンジニア——いずれも聴覚の直感を、計測可能・引用可能・再現可能な音響証拠に変換します。エクスポートフィールドは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のメタデータ要素を参考（フィールド対照は完了済み、自動検証で管理）、カスタムマッピングに対応し、すべての録音を長期アーカイブ・トレーサブルにします。3ペインワークスペースでスペクトル・スペクトログラム・3Dビューをいつでも開け、研究の整理を一気通貫で。',
       cta1: 'ダウンロード',
       cta2: '3つのピッチエンジンを詳しく',
       github: 'GitHub で見る',
@@ -759,7 +759,7 @@ const dict = {
     product: {
       label: '音楽学とデジタル・ヒューマニティーズのための',
       title: 'AcouScope を知る',
-      body: 'AcouScopeは音楽学・音響学・デジタル・ヒューマニティーズなど分野の研究のための専門音響分析ソフトウェアです。厳密な学術的態度で、音の測定・分析・アーカイブを一体化し、教室でのデモ、フィールド採録から論文の図や長期音源保存まで、すべてこなします。3つのSOTAピッチ検出エンジン（pYIN / SwiftF0 / RMVPE）を内蔵し、研究シーンに応じて柔軟に切替可能で、CPUだけで高効率に推論できます。デ量子化連続ピッチ技術は、微分音やグリンドなどの細かな差を忠実に再現し、AI解釈とフィールドメタデータエクスポートは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のメタデータ要素を参考（フィールド対照確認は進行中）、カスタムマッピングに対応し、分析図が明確で信頼でき、すべての録音が根拠を伴い長期保存可能にします。さらに9種のテーマと二言語インターフェース（簡体字中国語 / 繁体字中国語 / English）を提供し、学術研究の厳密さと日常使いの快適さを両立します。',
+      body: 'AcouScopeは音楽学・音響学・デジタル・ヒューマニティーズなど分野の研究のための専門音響分析ソフトウェアです。厳密な学術的態度で、音の測定・分析・アーカイブを一体化し、教室でのデモ、フィールド採録から論文の図や長期音源保存まで、すべてこなします。3つのSOTAピッチ検出エンジン（pYIN / SwiftF0 / RMVPE）を内蔵し、研究シーンに応じて柔軟に切替可能で、CPUだけで高効率に推論できます。デ量子化連続ピッチ技術は、微分音やグリンドなどの細かな差を忠実に再現し、AI解釈とフィールドメタデータエクスポートは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のメタデータ要素を参考（フィールド対照は完了済み、自動検証で管理）、カスタムマッピングに対応し、分析図が明確で信頼でき、すべての録音が根拠を伴い長期保存可能にします。さらに9種のテーマと二言語インターフェース（簡体字中国語 / 繁体字中国語 / English）を提供し、学術研究の厳密さと日常使いの快適さを両立します。',
       spectrum: '単一ウィンドウ3ペインワークスペース · 3つのピッチエンジン',
       quick: [
         { n: '3×', l: 'ピッチエンジン' },
@@ -789,7 +789,7 @@ const dict = {
         { title: 'core / full デュアルパッケージ', desc: 'full は AI エンジンと FFmpeg を内蔵しオフラインで即使えます；core は約 1/6 のサイズで AI コンポーネントを必要時にダウンロード。同じ機能を、ネットワークとストレージに応じて選択。', tag: 'Two Packages' },
         { title: 'デ量子化連続ピッチ', desc: '放物線補間 + 期待値法で連続 Hz を出力し、微分音やグリンドなどの細かな差を忠実に記録。', tag: 'Microtone' },
         { title: 'ローカルAI学術解釈', desc: '右側で「AI 解釈」をクリックすると、サンプリングレート・基音・セントなどの数値コンテキストを端末内モデルに送り、学術的な読み解きをストリーミング生成、連続で追加質問可能 —— プライバシーは端末の外に出ず、オフラインでも利用可能。', tag: 'AI Insight' },
-        { title: '国内外メタデータ要素を参考にしたエクスポート', desc: 'エクスポートフィールドは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のメタデータ要素を参考（フィールド対照確認は進行中）、カスタムマッピングに対応；ワンクリックでフィールドレポートをエクスポート（JSON / XML / CSV）：アーカイブ番号、プロジェクト名、伝承者、採集日時、地域、分類、技術情報 —— すべての音に根拠を持たせ、長期アーカイブ・トレーサブルにし、ジャーナルやアーカイブにそのまま提出可能。', tag: 'メタデータ要素 · カスタムマッピング' },
+        { title: '国内外メタデータ要素を参考にしたエクスポート', desc: 'エクスポートフィールドは IASA-TC 04 / IMDI / GB/T 31219.4 / DA/T 63 等のメタデータ要素を参考（フィールド対照は完了済み、自動検証で管理）、カスタムマッピングに対応；ワンクリックでフィールドレポートをエクスポート（JSON / XML / CSV）：アーカイブ番号、プロジェクト名、伝承者、採集日時、地域、分類、技術情報 —— すべての音に根拠を持たせ、長期アーカイブ・トレーサブルにし、ジャーナルやアーカイブにそのまま提出可能。', tag: 'メタデータ要素 · カスタムマッピング' },
         { title: '極限の低スペックデバイス対応', desc: 'Python実行環境の設定不要：full パッケージは AI エンジンと FFmpeg を内蔵しインストール後すぐオフライン；core パッケージは約 1/6 のサイズでモデルを初回使用時に必要に応じてダウンロード（検証付き）した後オフラインで使えます。ベクトル化DSPとストリーミング処理により、フィールドにネットワークが無くても、古いデバイスでも30分の長時間録音をスムーズに分析。', tag: 'オフライン利用可能' },
       ],
     },
@@ -839,7 +839,7 @@ const dict = {
       rowPrec: '精度',
       rowUse: '適用シーン',
       stdArchive: '参考にしたメタデータ要素',
-      stdArchiveNote: 'フィールド対照確認は進行中（適合性の声明は行わない）',
+      stdArchiveNote: 'フィールド対照は完了済み（閉鎖語彙・標準全文の適合性を宣言しません）',
       pitchEng: 'ピッチエンジン',
     },
     vision: {
