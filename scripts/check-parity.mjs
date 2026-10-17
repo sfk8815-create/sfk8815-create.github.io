@@ -13,7 +13,7 @@
 //                403 唯一例外 = src/components/socialIcons.tsx（白名单）
 //   ③ 禁用词     符合标准 / 无损映射 / 需系统编码器 / compliant / conformance
 //                （英文词按"正向声明"计数：no/not/non- 引导的否定不计）；
-//                且 字段对照核对中|欄位對照核對中|under review 合计 ≥3（三语各一）；
+//                且 四标准字段级对照已完成|四標準欄位級對照已完成|field-by-field mapping complete 合计 ≥3（三语各一）；
 //                旧定位语零残留（音频分析软件 / 音訊分析軟體 / audio analysis application 各 0；S3-t1）
 //   ④ 渲染面     src/** 中 dangerouslySetInnerHTML = 0；indexOf('</b>') = 0；
 //                若 src/data/*.ts 含 <b>，则 HelpPage.tsx 必须含 renderRich
@@ -337,9 +337,9 @@ function record(name, pass, details) {
   }
   // 限定语三语各一：合计 ≥3
   let qual = 0
-  for (const w of ['字段对照核对中', '欄位對照核對中', 'under review']) qual += scanAll(new RegExp(w, w === 'under review' ? 'i' : '')).count
-  if (qual < 3) { pass = false; details.push(`FAIL: 「字段对照核对中|欄位對照核對中|under review」合计 ${qual} < 3`) }
-  else details.push(`限定语「…核对中/under review」合计 ${qual} ≥ 3（三语各一）✓`)
+  for (const w of ['四标准字段级对照已完成', '四標準欄位級對照已完成', 'field-by-field mapping complete']) qual += scanAll(new RegExp(w, w === 'field-by-field mapping complete' ? 'i' : '')).count
+  if (qual < 3) { pass = false; details.push(`FAIL: 「四标准字段级对照已完成|四標準欄位級對照已完成|field-by-field mapping complete」合计 ${qual} < 3`) }
+  else details.push(`限定语「…对照已完成 / mapping complete」合计 ${qual} ≥ 3（三语各一）✓`)
   record('③ 禁用词（符合标准/无损映射/需系统编码器/compliant/conformance/旧定位语零残留）', pass, details)
 }
 
