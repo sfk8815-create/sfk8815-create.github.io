@@ -8,8 +8,8 @@
 //
 // 防"裸标签 / 数字漂移 / 键不齐"三类回归（真实事故驱动）：
 //   ① 五语键齐   src/i18n/index.tsx 的 dict（sc/tc/en/ko/ja）键集合相等、无空值
-//   ② 数字口径   约定值必须出现（2148 / 9.2 / 9 套|Nine themes）；
-//                旧值零残留（38×|38x、42×、91.8、10 套、Ten themes）；
+//   ② 数字口径   约定值必须出现（2991 / 9.2 / 9 套|Nine themes）；
+//                旧值零残留（38×|38x、42×、90.2、10 套、Ten themes）；
 //                403 唯一例外 = src/components/socialIcons.tsx（白名单）
 //   ③ 禁用词     符合标准 / 无损映射 / 需系统编码器 / compliant / conformance
 //                （英文词按"正向声明"计数：no/not/non- 引导的否定不计）；
@@ -17,7 +17,7 @@
 //                旧定位语零残留（音频分析软件 / 音訊分析軟體 / audio analysis application 各 0；S3-t1）
 //   ④ 渲染面     src/** 中 dangerouslySetInnerHTML = 0；indexOf('</b>') = 0；
 //                若 src/data/*.ts 含 <b>，则 HelpPage.tsx 必须含 renderRich
-//   ⑤ 帮助页结构 quickstart.ts 五语各 14 条；manual.ts 五语各 19 节、
+//   ⑤ 帮助页结构 quickstart.ts 五语各 14 条；manual.ts 五语各 22 节、
 //                逐节条数五语一致（第 18 节为 tables，条数 = 表行数合计）
 //   ⑥ changelog/products 五语一致性（S3-s4）：
 //                changelog.ts 五语条数一致（由 sc 段推出，勿写死）+ 逐节一致；
@@ -259,7 +259,7 @@ function record(name, pass, details) {
   let pass = true
   const SW = 'src/components/socialIcons.tsx' // 403 唯一例外：SVG 路径几何数据
   const required = [
-    { label: '2148', re: /(?<![0-9])2148(?![0-9])/ },
+    { label: '2991', re: /(?<![0-9])2991(?![0-9])/ },
     { label: '9.2', re: /(?<![0-9.])9\.2(?![0-9])/ },
     { label: '9 套|Nine themes', re: /(?<![0-9])9 套|\bNine themes\b/ },
   ]
@@ -271,7 +271,7 @@ function record(name, pass, details) {
   const stale = [
     { label: '38×|38x', re: /(?<![0-9])38[×x](?![0-9])/ },
     { label: '42×', re: /(?<![0-9])42×(?![0-9])/ },
-    { label: '91.8', re: /(?<![0-9.])91\.8(?![0-9])/ },
+    { label: '90.2', re: /(?<![0-9.])90\.2(?![0-9])/ },
     { label: '10 套', re: /(?<![0-9])10 套/ },
     { label: 'Ten themes', re: /\bTen themes\b/ },
   ]
@@ -289,7 +289,7 @@ function record(name, pass, details) {
       details.push(`FAIL: 「403」在白名单外命中 ${r.count} 处 — [${r.hits.slice(0, 5).map((h) => `${h.file}:${h.line}`).join(', ')}]`)
     } else details.push(`「403」仅白名单 ${SW}（${r.whitelisted} 处 SVG 几何数据），其余零命中 ✓`)
   }
-  record('② 数字口径（2148/9.2/9套 · 旧值零残留 · 403白名单）', pass, details)
+  record('② 数字口径（2991/9.2/9套 · 旧值零残留 · 403白名单）', pass, details)
 }
 
 // ---- ③ 禁用词（src/**；英文词按正向声明计数） ----
@@ -371,7 +371,7 @@ function record(name, pass, details) {
   record('④ 渲染面（dangerouslySetInnerHTML / indexOf(\'</b>\') / renderRich）', pass, details)
 }
 
-// ---- ⑤ 帮助页结构（quickstart 五语各 14 条；manual 五语各 19 节、逐节一致） ----
+// ---- ⑤ 帮助页结构（quickstart 五语各 14 条；manual 五语各 22 节、逐节一致） ----
 {
   const details = []
   let pass = true
@@ -390,15 +390,15 @@ function record(name, pass, details) {
     let ok = true
     for (const l of langs) {
       const n = mn[l]?.sections?.length ?? -1
-      if (n !== 19) { pass = false; ok = false; details.push(`FAIL: manual ${l} = ${n} 节（应 19）`) }
+      if (n !== 22) { pass = false; ok = false; details.push(`FAIL: manual ${l} = ${n} 节（应 22）`) }
     }
     if (ok) {
-      details.push('manual 五语各 19 节 ✓')
+      details.push('manual 五语各 22 节 ✓')
       // 逐节条数：items 节 = items.length；tables 节（第 18 节）= 表行数合计
       const entryCount = (sec) =>
         Array.isArray(sec.items) ? sec.items.length : (Array.isArray(sec.tables) ? sec.tables.reduce((s, t) => s + (t.rows?.length ?? 0), 0) : -1)
       let mismatch = 0
-      for (let i = 0; i < 19; i++) {
+      for (let i = 0; i < 22; i++) {
         const counts = langs.map((l) => entryCount(mn[l].sections[i]))
         if (new Set(counts).size > 1) {
           mismatch++
