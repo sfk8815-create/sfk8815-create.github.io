@@ -24,13 +24,14 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   sc: {
     title: '开发日志',
     subtitle: 'v0.98 → v0.99 更新要点：九类更新、每条一行，★ 为本版重磅。',
-    version: 'v0.99.20261201',
+    version: 'v0.99.20261202',
     sections: [
       {
         title: '10–12 月新增 —— 多文件测量、可编辑律制、应用内组件',
         items: [
           { star: true, text: '多文件同时测量：一次操作并发测量多段录音，每个文件一行结果，可导出 CSV 并再导入。' },
           { star: true, text: '设置改为独立窗口，新增「组件」页：ffmpeg、llama.cpp、Ollama 和音高模型可在应用内安装（core 包）。' },
+          { text: '腔层、滑音回挂、起音检测和往复度计数并入分析流程：音腔与腔格读数由软件本身产出，同一输入与参数下可复算。' },
           { text: '自定义律制模板库：可新建和编辑律制，设根音 Hz，分析时作为参照网格。' },
           { text: '测量带不确定度：共享峰值插值、不确定度模型、有效数字，测量元数据随结果导出。' },
           { text: '命令面板（Ctrl+Shift+K）可按名字找命令；数值框可拖动调整，也可直接输入算式。' },
@@ -123,7 +124,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程质量 —— 面向“可复现”的承诺',
         items: [
-          { text: '自动化测试 4296 项，逐文件隔离回归，保证每次改动可追溯。' },
+          { text: '自动化测试 4453 项，逐文件隔离回归，保证每次改动可追溯。' },
           { text: '冻结守卫：图表结构 / 主题令牌 / 图标资产均有守卫，防止静默回归。' },
           { text: '发布链：许可头、第三方清单、模型来源与校验值齐备。' },
         ],
@@ -133,13 +134,14 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   tc: {
     title: '開發日誌',
     subtitle: 'v0.98 → v0.99 更新要點：九類更新、每條一行，★ 為本版重磅。',
-    version: 'v0.99.20261201',
+    version: 'v0.99.20261202',
     sections: [
       {
         title: '10–12 月新增 —— 多檔案測量、可編輯律制、應用內元件',
         items: [
           { star: true, text: '多檔案同時測量：一次操作並行測量多段錄音，每個檔案一行結果，可匯出 CSV 並再匯入。' },
           { star: true, text: '設定改為獨立視窗，新增「元件」頁：ffmpeg、llama.cpp、Ollama 與音高模型可在應用內安裝（core 包）。' },
+          { text: '腔層、滑音回掛、起音偵測與往復度計數併入分析流程：音腔與腔格讀數由軟體本身產出，同一輸入與參數下可重算。' },
           { text: '自訂律制範本庫：可新增與編輯律制，設定根音 Hz，分析時作為參照網格。' },
           { text: '測量帶不確定度：共用峰值插值、不確定度模型、有效數字，測量中繼資料隨結果匯出。' },
           { text: '命令面板（Ctrl+Shift+K）可依名稱找命令；數值框可拖曳調整，也可直接輸入算式。' },
@@ -232,7 +234,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程品質 —— 面向「可重現」的承諾',
         items: [
-          { text: '自動化測試 4296 項，逐檔案隔離回歸，保證每次改動可追溯。' },
+          { text: '自動化測試 4453 項，逐檔案隔離回歸，保證每次改動可追溯。' },
           { text: '凍結守護：圖表結構 / 主題代幣 / 圖示資產均有守護，防止靜默回歸。' },
           { text: '發布鏈：許可頭、第三方清單、模型來源與校驗值齊備。' },
         ],
@@ -242,13 +244,14 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   en: {
     title: 'Changelog',
     subtitle: 'v0.98 → v0.99 highlights: nine categories, one line each — ★ marks this release’s headliners.',
-    version: 'v0.99.20261201',
+    version: 'v0.99.20261202',
     sections: [
       {
         title: 'Oct–Dec additions — multi-file measurement, editable tunings, in-app components',
         items: [
           { star: true, text: 'Multi-file measurement: one action measures several recordings in parallel, one result row per file, with CSV export and re-import.' },
           { star: true, text: 'Settings now open in their own window, with a new Components page: ffmpeg, llama.cpp, Ollama and pitch models can be installed in the app (core build).' },
+          { text: 'Cavity layer, glide attachment, onset detection and turn counting are now part of the analysis pipeline: cavity and cavity-type readouts come from the software itself and can be recomputed from the same input and parameters.' },
           { text: 'Custom tuning library: create and edit tunings, set a root pitch in Hz, and use them as the reference grid.' },
           { text: 'Measurements carry uncertainty: shared peak interpolation, an uncertainty model, significant figures, and measurement metadata in exports.' },
           { text: 'Command palette (Ctrl+Shift+K) finds commands by name. Number fields can be dragged, or you can type an expression.' },
@@ -341,7 +344,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'Engineering quality — a commitment to reproducibility',
         items: [
-          { text: '4296 automated tests, per-file isolated regression, ensuring every change is traceable.' },
+          { text: '4453 automated tests, per-file isolated regression, ensuring every change is traceable.' },
           { text: 'Freeze guards: chart structure / theme tokens / icon assets all guarded against silent regressions.' },
           { text: 'Release chain: license headers, third-party list, model sources and checksums all in place.' },
         ],
@@ -351,13 +354,14 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   ko: {
     title: '개발 로그',
     subtitle: 'v0.98 → v0.99 주요 업데이트: 9개 카테고리, 항목당 한 줄 — ★는 이번 릴리스의 헤드라인 항목입니다.',
-    version: 'v0.99.20261201',
+    version: 'v0.99.20261202',
     sections: [
       {
         title: '10–12월 추가 —— 다중 파일 측정, 편집 가능한 율제, 앱 내 구성요소',
         items: [
           { star: true, text: '다중 파일 동시 측정: 한 번의 동작으로 여러 녹음을 병렬 측정하고, 파일마다 결과 한 줄, CSV 내보내기와 다시 불러오기를 지원합니다.' },
           { star: true, text: '설정이 별도 창으로 바뀌고 「구성요소」 페이지가 생겼습니다: ffmpeg, llama.cpp, Ollama, 피치 모델을 앱 안에서 설치할 수 있습니다(core 빌드).' },
+          { text: '음강 층, 글라이드 부착, 온셋 검출, 왕복 횟수 계산이 분석 흐름에 포함되었습니다: 음강과 강격 판독값은 소프트웨어 자체가 산출하며 같은 입력과 매개변수로 다시 계산할 수 있습니다.' },
           { text: '사용자 율제 템플릿 라이브러리: 율제를 만들고 편집하며 기준음 Hz를 지정해 참조 격자로 씁니다.' },
           { text: '측정에 불확실도 포함: 공용 피크 보간, 불확실도 모델, 유효숫자, 내보내기에 측정 메타데이터를 담습니다.' },
           { text: '명령 팔레트(Ctrl+Shift+K)로 이름으로 명령을 찾습니다. 숫자 입력란은 드래그하거나 수식을 직접 입력할 수 있습니다.' },
@@ -450,7 +454,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '엔지니어링 품질 —— “재현 가능”에 대한 약속',
         items: [
-          { text: '자동화 테스트 4296개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
+          { text: '자동화 테스트 4453개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
           { text: '프리즈 가드: 차트 구조 / 테마 토큰 / 아이콘 자산 모두 가드가 있어 침묵 회귀를 방지합니다.' },
           { text: '릴리스 체인: 라이선스 헤더, 제3자 목록, 모델 출처와 체크섬이 모두 갖춰져 있습니다.' },
         ],
@@ -460,13 +464,14 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   ja: {
     title: '開発ログ',
     subtitle: 'v0.98 → v0.99 の主な更新：9カテゴリ、各1行 — ★は本リリースの見出し項目です。',
-    version: 'v0.99.20261201',
+    version: 'v0.99.20261202',
     sections: [
       {
         title: '10〜12月の追加 —— 複数ファイル測定、編集できる律、アプリ内コンポーネント',
         items: [
           { star: true, text: '複数ファイルの同時測定：1回の操作で複数の録音を並列に測定し、ファイルごとに結果を1行表示。CSVの書き出しと再読み込みに対応します。' },
           { star: true, text: '設定が独立したウィンドウになり、「コンポーネント」ページを追加：ffmpeg、llama.cpp、Ollama、ピッチモデルをアプリ内でインストールできます（coreビルド）。' },
+          { text: '腔層、グリッサンド付着、オンセット検出、往復回数のカウントが解析フローに加わりました：音腔と腔格の読み取りはソフトウェア自身が出力し、同じ入力とパラメータで再計算できます。' },
           { text: 'ユーザー定義の律テンプレートライブラリ：律の作成と編集、根音Hzの指定ができ、参照グリッドとして使えます。' },
           { text: '測定に不確かさを付与：共通のピーク補間、不確かさモデル、有効数字を備え、書き出しに測定メタデータを含めます。' },
           { text: 'コマンドパレット（Ctrl+Shift+K）で名前からコマンドを探せます。数値欄はドラッグでき、式の直接入力にも対応します。' },
@@ -559,7 +564,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'エンジニアリング品質 —— 「再現可能」への約束',
         items: [
-          { text: '自動化テスト 4296 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
+          { text: '自動化テスト 4453 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
           { text: 'フリーズガード：チャート構造 / テーマトークン / アイコンアセットすべてにガードを設け、サイレントリグレッションを防止。' },
           { text: 'リリースチェーン：ライセンスヘッダー、サードパーティリスト、モデルの出所とチェックサムがすべて整っている。' },
         ],

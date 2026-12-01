@@ -27,7 +27,7 @@ const dict = {
       cta1: '下载',
       cta2: '看三个音高引擎',
       github: '在 GitHub 上查看',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       chip: '三个音高引擎 · 三栏工作台 · AI 释图',
     },
     product: {
@@ -94,7 +94,7 @@ const dict = {
       c1s: '每条线一个分析模块 · 气泡大小 = 该类模块数 · 时域 / 频域·频谱 / 音高·嗓音 / 空间·实时',
       c2t: '三个系统的构建，当前发布 macOS',
       c2s: 'macOS · Windows · Linux · 实心 = 已有构建',
-      c3t: '4296 项自动化测试（12 月统计）',
+      c3t: '4453 项自动化测试（12 月统计）',
       c3s: '算法 · 音频读写 · 界面 · 之后仍在增加',
       c4t: '两项常用功能：出图和 AI 释图',
       c4s: 'SVG / PDF / PNG 导出 · 本机或云端模型释图',
@@ -111,7 +111,7 @@ const dict = {
         { n: '9', label: '个分析模块', tag: 'Analysis Modules' },
         { n: '9', label: '套配色主题', tag: 'Themes' },
         { n: '3', label: '种完整界面语言', tag: 'EN / 简体 / 繁體（한국어、日本語 部分翻译，补齐中）' },
-        { n: '4296', label: '项自动化测试', tag: 'Automated Tests' },
+        { n: '4453', label: '项自动化测试', tag: 'Automated Tests' },
         { n: '2', label: '种安装包（core / full）', tag: 'Packages' },
       ],
       flag: [
@@ -149,7 +149,7 @@ const dict = {
     download: {
       eyebrow: 'DOWNLOAD',
       title: '下载 AcouScope',
-      subtitle: '当前版本 v0.99.20261201，只发布 macOS（Apple 芯片）。Intel Mac、Windows 和 Linux 的新版本在计划中，这三个平台的下载链接暂时指向上一版 v0.99.20260925。',
+      subtitle: '当前版本 v0.99.20261202，只发布 macOS（Apple 芯片）。Intel Mac、Windows 和 Linux 的新版本在计划中，这三个平台的下载链接暂时指向上一版 v0.99.20260925。',
       heroBtn: '下载',
       recommend: '为您推荐',
       allTitle: '全部平台与版本',
@@ -179,7 +179,7 @@ const dict = {
       license: '许可',
       rights: '© 2026 缙云声智（Jinyun SonicAI）\n西南大学艺术人类学研究所 · 西南大学中国音乐心理健康研究所',
       special: '谨以此软件，特别鸣谢并献予音乐声学领军学者、国务院特殊津贴专家：韩宝强 教授。',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       licenseValue: '开源可审计 · GPL-3.0-only',
     },
     changelog: {
@@ -210,7 +210,7 @@ const dict = {
       cta1: '下載',
       cta2: '看三個音高引擎',
       github: '在 GitHub 上檢視',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       chip: '三個音高引擎 · 三欄工作台 · AI 釋圖',
     },
     product: {
@@ -273,7 +273,7 @@ const dict = {
       c1s: '每條線一個分析模組 · 氣泡大小 = 該類模組數 · 時域 / 頻域·頻譜 / 音高·嗓音 / 空間·即時',
       c2t: '三個系統的建置，目前發布 macOS',
       c2s: 'macOS · Windows · Linux · 實心 = 已有建置',
-      c3t: '4296 項自動化測試（12 月統計）',
+      c3t: '4453 項自動化測試（12 月統計）',
       c3s: '演算法 · 音訊讀寫 · 介面 · 之後仍在增加',
       c4t: '兩項常用功能：出圖和 AI 釋圖',
       c4s: 'SVG / PDF / PNG 匯出 · 本機或雲端模型釋圖',
@@ -290,7 +290,7 @@ const dict = {
         { n: '9', label: '個分析模組', tag: 'Analysis Modules' },
         { n: '9', label: '套配色主題', tag: 'Themes' },
         { n: '3', label: '種完整介面語言', tag: 'EN / 簡體 / 繁體（한국어、日本語 部分翻譯，補齊中）' },
-        { n: '4296', label: '項自動化測試', tag: 'Automated Tests' },
+        { n: '4453', label: '項自動化測試', tag: 'Automated Tests' },
         { n: '2', label: '種安裝包（core / full）', tag: 'Packages' },
       ],
       flag: [
@@ -326,7 +326,7 @@ const dict = {
     download: {
       eyebrow: 'DOWNLOAD',
       title: '下載 AcouScope',
-      subtitle: '目前版本 v0.99.20261201，只發布 macOS（Apple 晶片）。Intel Mac、Windows 和 Linux 的新版本在規劃中，這三個平台的下載連結暫時指向上一版 v0.99.20260925。',
+      subtitle: '目前版本 v0.99.20261202，只發布 macOS（Apple 晶片）。Intel Mac、Windows 和 Linux 的新版本在規劃中，這三個平台的下載連結暫時指向上一版 v0.99.20260925。',
       heroBtn: '下載',
       recommend: '為您推薦',
       allTitle: '全部平台與版本',
@@ -356,7 +356,7 @@ const dict = {
       license: '授權',
       rights: '© 2026 縉雲聲智（Jinyun SonicAI）\n西南大學藝術人類學研究所 · 西南大學中國音樂心理健康研究所',
       special: '謹以此軟體，特別鳴謝並獻予音樂聲學領軍學者、國務院特殊津貼專家：韓寶強 教授。',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       licenseValue: '開源可審計 · GPL-3.0-only',
     },
     changelog: {
@@ -387,7 +387,7 @@ const dict = {
       cta1: 'Download',
       cta2: 'See the three pitch engines',
       github: 'View on GitHub',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       chip: 'Three pitch engines · three-pane workspace · AI interpretation',
     },
     product: {
@@ -450,7 +450,7 @@ const dict = {
       c1s: 'One line per module · bubble size = modules in the group · time domain / frequency·spectrum / pitch·voice / space·real-time',
       c2t: 'Builds for three systems; macOS is the current release',
       c2s: 'macOS · Windows · Linux · filled = a build exists',
-      c3t: '4296 automated tests (counted in December)',
+      c3t: '4453 automated tests (counted in December)',
       c3s: 'algorithms · audio I/O · UI · still growing',
       c4t: 'Two everyday features: figures and AI interpretation',
       c4s: 'SVG / PDF / PNG export · local or cloud models for interpretation',
@@ -467,7 +467,7 @@ const dict = {
         { n: '9', label: 'analysis modules', tag: 'Analysis Modules' },
         { n: '9', label: 'colour themes', tag: 'Themes' },
         { n: '3', label: 'fully translated UI languages', tag: 'EN / Simplified / Traditional (Korean and Japanese partly translated, in progress)' },
-        { n: '4296', label: 'automated tests', tag: 'Automated Tests' },
+        { n: '4453', label: 'automated tests', tag: 'Automated Tests' },
         { n: '2', label: 'installer types (core / full)', tag: 'Packages' },
       ],
       flag: [
@@ -503,7 +503,7 @@ const dict = {
     download: {
       eyebrow: 'DOWNLOAD',
       title: 'Download AcouScope',
-      subtitle: 'The current version is v0.99.20261201, released for macOS (Apple silicon) only. New builds for Intel Mac, Windows and Linux are planned; until then those links point to the previous version, v0.99.20260925.',
+      subtitle: 'The current version is v0.99.20261202, released for macOS (Apple silicon) only. New builds for Intel Mac, Windows and Linux are planned; until then those links point to the previous version, v0.99.20260925.',
       heroBtn: 'Download',
       recommend: 'Recommended for you',
       allTitle: 'All platforms & builds',
@@ -533,7 +533,7 @@ const dict = {
       license: 'License',
       rights: '© 2026 Jinyun SonicAI\nSouthwest University Art Anthropology Institute · Southwest University China Music Mental Health Institute',
       special: 'Dedicated with gratitude to the leading scholar in musical acoustics and expert of the State Council Special Allowance: Prof. Han Baoqiang.',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       licenseValue: 'Open-source & auditable · GPL-3.0-only',
     },
     changelog: {
@@ -563,7 +563,7 @@ const dict = {
       cta1: '다운로드',
       cta2: '피치 엔진 3종 보기',
       github: 'GitHub에서 보기',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       chip: '피치 엔진 3종 · 3패널 워크스페이스 · AI 해석',
     },
     product: {
@@ -626,7 +626,7 @@ const dict = {
       c1s: '선 하나가 모듈 하나 · 버블 크기 = 그룹의 모듈 수 · 시간 영역 / 주파수 영역·스펙트럼 / 피치·음성 / 공간·실시간',
       c2t: '세 운영체제용 빌드, 현재 배포는 macOS',
       c2s: 'macOS · Windows · Linux · 채움 = 빌드 있음',
-      c3t: '자동화 테스트 4296개(12월 집계)',
+      c3t: '자동화 테스트 4453개(12월 집계)',
       c3s: '알고리즘 · 오디오 입출력 · UI · 계속 늘어나는 중',
       c4t: '자주 쓰는 기능 두 가지: 그림 내보내기와 AI 해석',
       c4s: 'SVG / PDF / PNG 내보내기 · 로컬 또는 클라우드 모델로 해석',
@@ -643,7 +643,7 @@ const dict = {
         { n: '9', label: '분석 모듈', tag: 'Analysis Modules' },
         { n: '9', label: '색상 테마', tag: 'Themes' },
         { n: '3', label: '완전히 번역된 인터페이스 언어', tag: 'EN / 간체 / 번체 (한국어·日本語는 일부 번역, 보완 중)' },
-        { n: '4296', label: '자동화 테스트', tag: 'Automated Tests' },
+        { n: '4453', label: '자동화 테스트', tag: 'Automated Tests' },
         { n: '2', label: '설치 패키지 종류(core / full)', tag: 'Packages' },
       ],
       flag: [
@@ -679,7 +679,7 @@ const dict = {
     download: {
       eyebrow: 'DOWNLOAD',
       title: 'AcouScope 다운로드',
-      subtitle: '현재 버전은 v0.99.20261201이며, macOS(Apple 실리콘)용만 배포합니다. Intel Mac, Windows, Linux용 새 빌드는 계획 중이고, 그 플랫폼의 다운로드 링크는 당분간 이전 버전 v0.99.20260925를 가리킵니다.',
+      subtitle: '현재 버전은 v0.99.20261202이며, macOS(Apple 실리콘)용만 배포합니다. Intel Mac, Windows, Linux용 새 빌드는 계획 중이고, 그 플랫폼의 다운로드 링크는 당분간 이전 버전 v0.99.20260925를 가리킵니다.',
       heroBtn: '다운로드',
       recommend: '추천',
       allTitle: '전체 플랫폼과 버전',
@@ -709,7 +709,7 @@ const dict = {
       license: '라이선스',
       rights: '© 2026 Jinyun SonicAI\n서남대학교 예술인류학 연구소 · 서남대학교 중국음악심리건강 연구소',
       special: '이 소프트웨어로, 음악음향학의 선구적 학자이자 국무원 특별 보조금 전문가 한보강(韩宝强) 교수께 감사와 헌사를 전합니다.',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       licenseValue: '오픈소스·감사 가능 · GPL-3.0-only',
     },
     changelog: {
@@ -739,7 +739,7 @@ const dict = {
       cta1: 'ダウンロード',
       cta2: '3つのピッチエンジンを見る',
       github: 'GitHub で見る',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       chip: 'ピッチエンジン3種 · 3ペインのワークスペース · AI解釈',
     },
     product: {
@@ -802,7 +802,7 @@ const dict = {
       c1s: '線1本がモジュール1つ · 円の大きさ = グループ内のモジュール数 · 時間領域 / 周波数領域·スペクトル / ピッチ·音声 / 空間·リアルタイム',
       c2t: '3つの OS 向けビルド、現在の配布は macOS',
       c2s: 'macOS · Windows · Linux · 塗りつぶし = ビルドあり',
-      c3t: '自動テスト4296件（12月時点）',
+      c3t: '自動テスト4453件（12月時点）',
       c3s: 'アルゴリズム · 音声入出力 · UI · 現在も増えています',
       c4t: 'よく使う機能が2つ：作図とAI解釈',
       c4s: 'SVG / PDF / PNG の書き出し · ローカルまたはクラウドのモデルで解釈',
@@ -819,7 +819,7 @@ const dict = {
         { n: '9', label: '分析モジュール', tag: 'Analysis Modules' },
         { n: '9', label: '配色テーマ', tag: 'Themes' },
         { n: '3', label: '完全に翻訳済みの画面言語', tag: 'EN / 簡体字 / 繁体字（한국어·日本語は一部のみ翻訳済み、対応中）' },
-        { n: '4296', label: '件の自動テスト', tag: 'Automated Tests' },
+        { n: '4453', label: '件の自動テスト', tag: 'Automated Tests' },
         { n: '2', label: '種類のインストーラ（core / full）', tag: 'Packages' },
       ],
       flag: [
@@ -855,7 +855,7 @@ const dict = {
     download: {
       eyebrow: 'DOWNLOAD',
       title: 'AcouScope をダウンロード',
-      subtitle: '現在のバージョンは v0.99.20261201 で、配布しているのは macOS（Apple シリコン）版のみです。Intel Mac、Windows、Linux の新しいビルドは準備中で、それらのダウンロードリンクは当面、前のバージョン v0.99.20260925 を指します。',
+      subtitle: '現在のバージョンは v0.99.20261202 で、配布しているのは macOS（Apple シリコン）版のみです。Intel Mac、Windows、Linux の新しいビルドは準備中で、それらのダウンロードリンクは当面、前のバージョン v0.99.20260925 を指します。',
       heroBtn: 'ダウンロード',
       recommend: 'おすすめ',
       allTitle: '全プラットフォームとバージョン',
@@ -885,7 +885,7 @@ const dict = {
       license: 'ライセンス',
       rights: '© 2026 Jinyun SonicAI\n西南大学芸術人類学研究所 · 西南大学中国音楽メンタルヘルス研究所',
       special: 'このソフトウェアをもって、音楽音響学の先駆的学者であり国務院特別手当の専門家である 韓宝強（ハン・バオチャン）教授に、感謝と献辞を捧げます。',
-      version: 'v0.99.20261201',
+      version: 'v0.99.20261202',
       licenseValue: 'オープンソース・監査可能 · GPL-3.0-only',
     },
     changelog: {

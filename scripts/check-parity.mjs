@@ -8,7 +8,7 @@
 //
 // 防"裸标签 / 数字漂移 / 键不齐"三类回归（真实事故驱动）：
 //   ① 五语键齐   src/i18n/index.tsx 的 dict（sc/tc/en/ko/ja）键集合相等、无空值
-//   ② 数字口径   约定值必须出现（4296 / 9.2 / 9 套|Nine themes）；
+//   ② 数字口径   约定值必须出现（4453 / 9.2 / 9 套|Nine themes）；
 //                旧值零残留（38×|38x、42×、90.2、10 套、Ten themes）；
 //                403 唯一例外 = src/components/socialIcons.tsx（白名单）
 //   ③ 禁用词     符合标准 / 无损映射 / 需系统编码器 / compliant / conformance
@@ -259,7 +259,7 @@ function record(name, pass, details) {
   let pass = true
   const SW = 'src/components/socialIcons.tsx' // 403 唯一例外：SVG 路径几何数据
   const required = [
-    { label: '4296', re: /(?<![0-9])4296(?![0-9])/ },
+    { label: '4453', re: /(?<![0-9])4453(?![0-9])/ },
     { label: '9.2', re: /(?<![0-9.])9\.2(?![0-9])/ },
     { label: '9 套|Nine themes', re: /(?<![0-9])9 套|\bNine themes\b/ },
   ]
@@ -289,7 +289,7 @@ function record(name, pass, details) {
       details.push(`FAIL: 「403」在白名单外命中 ${r.count} 处 — [${r.hits.slice(0, 5).map((h) => `${h.file}:${h.line}`).join(', ')}]`)
     } else details.push(`「403」仅白名单 ${SW}（${r.whitelisted} 处 SVG 几何数据），其余零命中 ✓`)
   }
-  record('② 数字口径（4296/9.2/9套 · 旧值零残留 · 403白名单）', pass, details)
+  record('② 数字口径（4453/9.2/9套 · 旧值零残留 · 403白名单）', pass, details)
 }
 
 // ---- ③ 禁用词（src/**；英文词按正向声明计数） ----
