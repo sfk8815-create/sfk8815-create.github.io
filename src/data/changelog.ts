@@ -24,12 +24,24 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   sc: {
     title: '开发日志',
     subtitle: 'v0.98 → v0.99 更新要点：九类更新、每条一行，★ 为本版重磅。',
-    version: 'v0.99.20260925',
+    version: 'v0.99.20261201',
     sections: [
+      {
+        title: '10–12 月新增 —— 多文件测量、可编辑律制、应用内组件',
+        items: [
+          { star: true, text: '多文件同时测量：一次操作并发测量多段录音，每个文件一行结果，可导出 CSV 并再导入。' },
+          { star: true, text: '设置改为独立窗口，新增「组件」页：ffmpeg、llama.cpp、Ollama 和音高模型可在应用内安装（core 包）。' },
+          { text: '自定义律制模板库：可新建和编辑律制，设根音 Hz，分析时作为参照网格。' },
+          { text: '测量带不确定度：共享峰值插值、不确定度模型、有效数字，测量元数据随结果导出。' },
+          { text: '命令面板（Ctrl+Shift+K）可按名字找命令；数值框可拖动调整，也可直接输入算式。' },
+          { text: '工具菜单新增合成音高生成器，WAV 可导出 24-bit。' },
+          { text: 'MCP 服务（本机 stdio，默认关闭，白名单隔离），可在设置里开启。' },
+        ],
+      },
       {
         title: '分析引擎 —— 同一段录音，三套引擎按场景切换',
         items: [
-          { star: true, text: '三套 SOTA 音高引擎并存：pYIN（流式/实时）、SwiftF0（轻量离线）、RMVPE（复音·嘈杂人声）——按研究场景切换，纯 CPU ONNX 推理，不依赖 GPU。' },
+          { star: true, text: '三套音高引擎并存：pYIN（流式/实时）、SwiftF0（轻量离线）、RMVPE（复音·嘈杂人声）——按研究场景切换，纯 CPU ONNX 推理，不依赖 GPU。' },
           { star: true, text: '反量化连续音高：输出连续 Hz 而非离散网格，微分音与滑音等细微差别被忠实保留——这正是民族音乐学与音声学关心的对象。' },
           { text: '流式音高采用 20 cent 网格 HMM + Viterbi 平滑，兼顾实时性与稳定性。' },
           { text: '静音段误检门控、超量程次谐波抑制：录音里的“无声段”与“极低音”不再产出假音高。' },
@@ -43,7 +55,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
           { star: true, text: '三栏工作台：左侧分析导航（7 大视图一键切换，已分析自动打勾）、中央画布堆叠、右侧检查器实时读数；栏宽、折叠态、上次视图重启后原样恢复。' },
           { star: true, text: '主工具栏「工作区开关组」：批处理 / 房间模态 / 房间声学 / 图表设计器统一为一组开关，互斥、再点收回常规工作区。' },
           { text: '侧滑抽屉全面退役，改常驻面板。' },
-          { text: '帮助 ▸ 检查更新（只通知）：有新版本在状态栏提示并附更新说明链接；请求零标识（不带版本号/设备信息）、每日至多一次，可随时在「设置 → AI」关闭。' },
+          { text: '帮助 ▸ 检查更新（只通知）：有新版本在状态栏提示并附更新说明链接；请求零标识（不带版本号/设备信息）、默认关闭，在设置里开启后每日至多一次。' },
           { text: '应用内微信群二维码入口与「支持一下」致谢框，替代旧授权码机制。' },
           { text: '三栏分界线：悬停时在光标处浮现 ◁‖▷ 抓手，拖拽改宽、双击收放。' },
           { text: '面板头统一构件（标题 + 右操作区）与空态/分组规范落地，界面语言从“控件堆放”变为“仪器版面”。' },
@@ -111,7 +123,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程质量 —— 面向“可复现”的承诺',
         items: [
-          { text: '自动化测试 2991 项，逐文件隔离回归，保证每次改动可追溯。' },
+          { text: '自动化测试 4296 项，逐文件隔离回归，保证每次改动可追溯。' },
           { text: '冻结守卫：图表结构 / 主题令牌 / 图标资产均有守卫，防止静默回归。' },
           { text: '发布链：许可头、第三方清单、模型来源与校验值齐备。' },
         ],
@@ -121,12 +133,24 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   tc: {
     title: '開發日誌',
     subtitle: 'v0.98 → v0.99 更新要點：九類更新、每條一行，★ 為本版重磅。',
-    version: 'v0.99.20260925',
+    version: 'v0.99.20261201',
     sections: [
+      {
+        title: '10–12 月新增 —— 多檔案測量、可編輯律制、應用內元件',
+        items: [
+          { star: true, text: '多檔案同時測量：一次操作並行測量多段錄音，每個檔案一行結果，可匯出 CSV 並再匯入。' },
+          { star: true, text: '設定改為獨立視窗，新增「元件」頁：ffmpeg、llama.cpp、Ollama 與音高模型可在應用內安裝（core 包）。' },
+          { text: '自訂律制範本庫：可新增與編輯律制，設定根音 Hz，分析時作為參照網格。' },
+          { text: '測量帶不確定度：共用峰值插值、不確定度模型、有效數字，測量中繼資料隨結果匯出。' },
+          { text: '命令面板（Ctrl+Shift+K）可依名稱找命令；數值框可拖曳調整，也可直接輸入算式。' },
+          { text: '工具選單新增合成音高產生器，WAV 可匯出 24-bit。' },
+          { text: 'MCP 服務（本機 stdio，預設關閉，白名單隔離），可在設定裡開啟。' },
+        ],
+      },
       {
         title: '分析引擎 —— 同一段錄音，三套引擎按場景切換',
         items: [
-          { star: true, text: '三套 SOTA 音高引擎並存：pYIN（串流/即時）、SwiftF0（輕量離線）、RMVPE（複音·嘈雜人聲）——按研究場景切換，純 CPU ONNX 推理，不依賴 GPU。' },
+          { star: true, text: '三套音高引擎並存：pYIN（串流/即時）、SwiftF0（輕量離線）、RMVPE（複音·嘈雜人聲）——按研究場景切換，純 CPU ONNX 推理，不依賴 GPU。' },
           { star: true, text: '反量化連續音高：輸出連續 Hz 而非離散網格，微分音與滑音等細微差別被忠實保留——這正是民族音樂學與音聲學關心的對象。' },
           { text: '串流音高採用 20 cent 網格 HMM + Viterbi 平滑，兼顧即時性與穩定性。' },
           { text: '靜音段誤檢門控、超量程次諧波抑制：錄音裡的「無聲段」與「極低音」不再產出假音高。' },
@@ -140,7 +164,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
           { star: true, text: '三欄工作台：左側分析導航（7 大視圖一鍵切換，已分析自動打勾）、中央畫布堆疊、右側檢查器即時讀數；欄寬、折疊態、上次視圖重啟後原樣恢復。' },
           { star: true, text: '主工具列「工作區開關組」：批次處理 / 房間模態 / 房間聲學 / 圖表設計器統一為一組開關，互斥、再點收回常規工作區。' },
           { text: '側滑抽屜全面退役，改為常駐面板。' },
-          { text: '說明 ▸ 檢查更新（僅通知）：有新版本時在狀態列提示並附更新說明連結；請求零識別（不帶版本號/裝置資訊）、每日至多一次，可隨時在「設定 → AI」關閉。' },
+          { text: '說明 ▸ 檢查更新（僅通知）：有新版本時在狀態列提示並附更新說明連結；請求零識別（不帶版本號/裝置資訊）、預設關閉，在設定裡開啟後每日至多一次。' },
           { text: '應用內微信群二維碼入口與「支持一下」致謝框，取代舊授權碼機制。' },
           { text: '三欄分界線：懸停時在光標處浮現 ◁‖▷ 抓手，拖曳改寬、雙擊收放。' },
           { text: '面板頭統一構件（標題 + 右操作區）與空態/分組規範落地，介面語言從「控件堆放」變為「儀器版面」。' },
@@ -208,7 +232,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程品質 —— 面向「可重現」的承諾',
         items: [
-          { text: '自動化測試 2991 項，逐檔案隔離回歸，保證每次改動可追溯。' },
+          { text: '自動化測試 4296 項，逐檔案隔離回歸，保證每次改動可追溯。' },
           { text: '凍結守護：圖表結構 / 主題代幣 / 圖示資產均有守護，防止靜默回歸。' },
           { text: '發布鏈：許可頭、第三方清單、模型來源與校驗值齊備。' },
         ],
@@ -218,8 +242,20 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   en: {
     title: 'Changelog',
     subtitle: 'v0.98 → v0.99 highlights: nine categories, one line each — ★ marks this release’s headliners.',
-    version: 'v0.99.20260925',
+    version: 'v0.99.20261201',
     sections: [
+      {
+        title: 'Oct–Dec additions — multi-file measurement, editable tunings, in-app components',
+        items: [
+          { star: true, text: 'Multi-file measurement: one action measures several recordings in parallel, one result row per file, with CSV export and re-import.' },
+          { star: true, text: 'Settings now open in their own window, with a new Components page: ffmpeg, llama.cpp, Ollama and pitch models can be installed in the app (core build).' },
+          { text: 'Custom tuning library: create and edit tunings, set a root pitch in Hz, and use them as the reference grid.' },
+          { text: 'Measurements carry uncertainty: shared peak interpolation, an uncertainty model, significant figures, and measurement metadata in exports.' },
+          { text: 'Command palette (Ctrl+Shift+K) finds commands by name. Number fields can be dragged, or you can type an expression.' },
+          { text: 'New synthetic pitch generator in the Tools menu; WAV export now offers 24-bit.' },
+          { text: 'MCP server (local stdio, off by default, allowlist-isolated), switched on in Settings.' },
+        ],
+      },
       {
         title: 'Analysis engines — one recording, three engines by scenario',
         items: [
@@ -237,7 +273,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
           { star: true, text: 'Three-pane workspace: left analysis navigation (7 views one-click, auto-checked once analyzed), central stacked canvas, right inspector live readouts; pane widths, collapse states and last view restore exactly after restart.' },
           { star: true, text: 'Main-toolbar “workspace toggle group”: batch / room modes / room acoustics / chart designer unified into one mutually exclusive toggle group — click again to return to the regular workspace.' },
           { text: 'Side drawers fully retired in favor of persistent panels.' },
-          { text: 'Help ▸ Check for updates (notify-only): a new version shows a status-bar hint with an update-notes link; requests are identity-free (no version/device info), at most once a day, and can be turned off anytime under “Settings → AI”.' },
+          { text: 'Help ▸ Check for updates (notify-only): a new version shows a status-bar hint with an update-notes link; requests are identity-free (no version/device info), off by default; once enabled in Settings, at most once a day.' },
           { text: 'In-app WeChat group QR entry and a “Support us” acknowledgment box, replacing the old license-code gate.' },
           { text: 'Three-pane dividers: on hover a ◁‖▷ grip appears at the cursor — drag to resize, double-click to collapse/expand.' },
           { text: 'Unified panel headers (title + right action area) and empty-state/grouping conventions land, shifting the UI language from “piling controls” to “instrument layout”.' },
@@ -305,7 +341,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'Engineering quality — a commitment to reproducibility',
         items: [
-          { text: '2991 automated tests, per-file isolated regression, ensuring every change is traceable.' },
+          { text: '4296 automated tests, per-file isolated regression, ensuring every change is traceable.' },
           { text: 'Freeze guards: chart structure / theme tokens / icon assets all guarded against silent regressions.' },
           { text: 'Release chain: license headers, third-party list, model sources and checksums all in place.' },
         ],
@@ -315,12 +351,24 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   ko: {
     title: '개발 로그',
     subtitle: 'v0.98 → v0.99 주요 업데이트: 9개 카테고리, 항목당 한 줄 — ★는 이번 릴리스의 헤드라인 항목입니다.',
-    version: 'v0.99.20260925',
+    version: 'v0.99.20261201',
     sections: [
+      {
+        title: '10–12월 추가 —— 다중 파일 측정, 편집 가능한 율제, 앱 내 구성요소',
+        items: [
+          { star: true, text: '다중 파일 동시 측정: 한 번의 동작으로 여러 녹음을 병렬 측정하고, 파일마다 결과 한 줄, CSV 내보내기와 다시 불러오기를 지원합니다.' },
+          { star: true, text: '설정이 별도 창으로 바뀌고 「구성요소」 페이지가 생겼습니다: ffmpeg, llama.cpp, Ollama, 피치 모델을 앱 안에서 설치할 수 있습니다(core 빌드).' },
+          { text: '사용자 율제 템플릿 라이브러리: 율제를 만들고 편집하며 기준음 Hz를 지정해 참조 격자로 씁니다.' },
+          { text: '측정에 불확실도 포함: 공용 피크 보간, 불확실도 모델, 유효숫자, 내보내기에 측정 메타데이터를 담습니다.' },
+          { text: '명령 팔레트(Ctrl+Shift+K)로 이름으로 명령을 찾습니다. 숫자 입력란은 드래그하거나 수식을 직접 입력할 수 있습니다.' },
+          { text: '도구 메뉴에 합성 피치 생성기가 추가되었고 WAV는 24-bit로 내보낼 수 있습니다.' },
+          { text: 'MCP 서비스(로컬 stdio, 기본 꺼짐, 허용 목록 격리)는 설정에서 켭니다.' },
+        ],
+      },
       {
         title: '분석 엔진 —— 같은 녹음, 시나리오별 3개 엔진 전환',
         items: [
-          { star: true, text: '세 개의 SOTA 피치 엔진이 나란히: pYIN(스트리밍/실시간), SwiftF0(경량 오프라인), RMVPE(복음·소음이 많은 보컬) —— 연구 시나리오에 따라 전환, 순수 CPU ONNX 추론, GPU 불필요.' },
+          { star: true, text: '세 개의 피치 엔진이 나란히: pYIN(스트리밍/실시간), SwiftF0(경량 오프라인), RMVPE(복음·소음이 많은 보컬) —— 연구 시나리오에 따라 전환, 순수 CPU ONNX 추론, GPU 불필요.' },
           { star: true, text: '탈양자화 연속 피치: 이산 그리드가 아닌 연속 Hz를 출력하여 미세음과 글라이드 같은 미묘한 차이를 충실히 보존 —— 바로 민족음악학과 음향학이 주의하는 대상입니다.' },
           { text: '스트리밍 피치는 20 cent 그리드 HMM + Viterbi 평활화를 사용해 실시간성과 안정성을 동시에 확보합니다.' },
           { text: '무음 구간 오검출 게이팅, 초과 범위 하조파 억제: 녹음 속의 “무음 구간”과 “극저음”이 더 이상 가짜 피치를 생성하지 않습니다.' },
@@ -334,7 +382,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
           { star: true, text: '3패널 워크스페이스: 왼쪽 분석 내비게이션(7개 뷰 원클릭 전환, 분석 완료 자동 체크), 중앙 캔버스 스택, 오른쪽 인스펙터 실시간 읽기값; 패널 너비, 접힘 상태, 마지막 뷰가 재시작 후 그대로 복원됩니다.' },
           { star: true, text: '메인 도구모음「워크스페이스 토글 그룹」: 배치 처리 / 룸 모드 / 룸 음향 / 차트 디자이너를 한 토글 그룹으로 통합 — 상호 배타적이며, 다시 클릭하면 일반 워크스페이스로 돌아갑니다.' },
           { text: '사이드 드로어를 전면 폐지하고 상시 패널로 전환했습니다.' },
-          { text: '도움말 ▸ 업데이트 확인(알림만): 새 버전이 있으면 상태 표시줄에 알림과 업데이트 안내 링크를 표시합니다; 요청은 무식별(버전/기기 정보 없음), 하루 최대 한 번이며 「설정 → AI」에서 언제든 끌 수 있습니다.' },
+          { text: '도움말 ▸ 업데이트 확인(알림만): 새 버전이 있으면 상태 표시줄에 알림과 업데이트 안내 링크를 표시합니다; 요청은 무식별(버전/기기 정보 없음), 기본값은 꺼짐이며, 설정에서 켜면 하루 최대 한 번입니다.' },
           { text: '앱 내 위챗 그룹 QR 진입점과 「후원하기」 감사 박스로 기존 라이선스 코드 방식을 대체합니다.' },
           { text: '3패널 분할선: 호버 시 커서에 ◁‖▷ 그립이 나타납니다 — 드래그로 너비 변경, 더블클릭으로 접기/펼치기.' },
           { text: '패널 헤더 통일 구성 요소(제목 + 오른쪽 액션 영역)와 빈 상태/그룹화 규약이 적용되어, 인터페이스 언어가 “컨트롤 쌓기”에서 “기기 레이아웃”으로 바뀝니다.' },
@@ -402,7 +450,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '엔지니어링 품질 —— “재현 가능”에 대한 약속',
         items: [
-          { text: '자동화 테스트 2991개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
+          { text: '자동화 테스트 4296개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
           { text: '프리즈 가드: 차트 구조 / 테마 토큰 / 아이콘 자산 모두 가드가 있어 침묵 회귀를 방지합니다.' },
           { text: '릴리스 체인: 라이선스 헤더, 제3자 목록, 모델 출처와 체크섬이 모두 갖춰져 있습니다.' },
         ],
@@ -412,12 +460,24 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   ja: {
     title: '開発ログ',
     subtitle: 'v0.98 → v0.99 の主な更新：9カテゴリ、各1行 — ★は本リリースの見出し項目です。',
-    version: 'v0.99.20260925',
+    version: 'v0.99.20261201',
     sections: [
+      {
+        title: '10〜12月の追加 —— 複数ファイル測定、編集できる律、アプリ内コンポーネント',
+        items: [
+          { star: true, text: '複数ファイルの同時測定：1回の操作で複数の録音を並列に測定し、ファイルごとに結果を1行表示。CSVの書き出しと再読み込みに対応します。' },
+          { star: true, text: '設定が独立したウィンドウになり、「コンポーネント」ページを追加：ffmpeg、llama.cpp、Ollama、ピッチモデルをアプリ内でインストールできます（coreビルド）。' },
+          { text: 'ユーザー定義の律テンプレートライブラリ：律の作成と編集、根音Hzの指定ができ、参照グリッドとして使えます。' },
+          { text: '測定に不確かさを付与：共通のピーク補間、不確かさモデル、有効数字を備え、書き出しに測定メタデータを含めます。' },
+          { text: 'コマンドパレット（Ctrl+Shift+K）で名前からコマンドを探せます。数値欄はドラッグでき、式の直接入力にも対応します。' },
+          { text: 'ツールメニューに合成ピッチ生成器を追加。WAVは24-bitで書き出せます。' },
+          { text: 'MCPサービス（ローカルstdio、既定でオフ、許可リスト分離）は設定でオンにします。' },
+        ],
+      },
       {
         title: '分析エンジン —— 同じ録音、3エンジンをシーン別に切替',
         items: [
-          { star: true, text: '3つのSOTAピッチエンジンを並列搭載：pYIN（ストリーミング/リアルタイム）、SwiftF0（軽量オフライン）、RMVPE（複音・ノイズの多いボーカル）—— 研究シーンに応じて切替、純CPU ONNX推論、GPU不要。' },
+          { star: true, text: '3つのピッチエンジンを並列搭載：pYIN（ストリーミング/リアルタイム）、SwiftF0（軽量オフライン）、RMVPE（複音・ノイズの多いボーカル）—— 研究シーンに応じて切替、純CPU ONNX推論、GPU不要。' },
           { star: true, text: 'デ量子化連続ピッチ：離散グリッドではなく連続 Hz を出力し、微分音やグリンドなどの細かな差を忠実に保持 —— まさに民族音楽学と音響学が関心を持つ対象です。' },
           { text: 'ストリーミングピッチは 20 cent グリッド HMM + Viterbi スムージングを採用し、リアルタイム性と安定性を両立。' },
           { text: '無音区間の誤検出ゲーティング、超範囲のサブハーモニック抑制：録音中の“無音区間”と“極低音”がもう幻のピッチを生みません。' },
@@ -431,7 +491,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
           { star: true, text: '3ペインワークスペース：左の分析ナビゲーション（7ビューをワンクリック切替、解析済みは自動チェック）、中央のキャンバススタック、右のインスペクターのライブ読み取り；ペイン幅・折りたたみ状態・最終ビューは再起動後もそのまま復元。' },
           { star: true, text: 'メインツールバーの「ワークスペース切替グループ」：バッチ処理 / ルームモード / ルーム音響 / チャートデザイナーを1つの切替グループに統合 —— 相互排他、もう一度クリックで通常ワークスペースに戻ります。' },
           { text: 'サイドドロワーは全面廃止し、常設パネルに移行。' },
-          { text: 'ヘルプ ▸ 更新を確認（通知のみ）：新バージョンがあるとステータスバーに通知と更新案内リンクを表示；リクエストは無識別（バージョン/デバイス情報なし）、1日1回まで、いつでも「設定 → AI」でオフにできます。' },
+          { text: 'ヘルプ ▸ 更新を確認（通知のみ）：新バージョンがあるとステータスバーに通知と更新案内リンクを表示；リクエストは無識別（バージョン/デバイス情報なし）、既定でオフ、設定でオンにすると1日1回までです。' },
           { text: 'アプリ内のWeChatグループQRコード入口と「支援する」感謝ボックスで、旧ライセンスコード方式を置き換え。' },
           { text: '3ペインの境界線：ホバーするとカーソル位置に ◁‖▷ グリップが表示 —— ドラッグで幅変更、ダブルクリックで折りたたみ/展開。' },
           { text: 'パネルヘッダーの統一コンポーネント（タイトル + 右アクション領域）と空状態/グループ化の規約を適用し、インターフェースの言語が「コントロールの積み重ね」から「計器レイアウト」へ。' },
@@ -499,7 +559,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'エンジニアリング品質 —— 「再現可能」への約束',
         items: [
-          { text: '自動化テスト 2991 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
+          { text: '自動化テスト 4296 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
           { text: 'フリーズガード：チャート構造 / テーマトークン / アイコンアセットすべてにガードを設け、サイレントリグレッションを防止。' },
           { text: 'リリースチェーン：ライセンスヘッダー、サードパーティリスト、モデルの出所とチェックサムがすべて整っている。' },
         ],

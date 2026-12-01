@@ -8,7 +8,7 @@ import Aurora from './bits/Aurora'
 
 // 帮助页（快速入门 + 快捷键说明，三语）—— 风格骨架同 ChangelogPage
 // 14 条与应用内帮助同步；{sc_*} 占位符经 SC_KEYS 统一替换
-const VERSION = 'v0.99.20260925' // 页面顶部徽标版本（站点统一口径）
+const VERSION = 'v0.99.20261201' // 页面顶部徽标版本（站点统一口径）
 
 // <b>…</b> → 真实 <strong>（粗体引导词），其余纯文本原样通过（渲染面禁裸标签）
 function renderRich(text: string) {

@@ -23,8 +23,8 @@ export const PLATFORMS: PlatformGroup[] = [
     os: 'macOS',
     mark: 'Ａ',
     subs: [
-      { name: 'Apple Silicon (M 系列)', pkg: 'DMG · arm64 · v0.99.20261011', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261011/AcouScope-0.99.20261011-macOS-arm64-core.dmg' },
-      { name: 'Intel', pkg: 'DMG · x86_64', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-macOS-x86_64-core.dmg' },
+      { name: 'Apple Silicon (M 系列)', pkg: 'DMG · arm64 · v0.99.20261201', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261201/AcouScope-0.99.20261201-macOS-arm64-core.dmg' },
+      { name: 'Intel', pkg: 'DMG · x86_64 · 上一版 v0.99.20260925', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-macOS-x86_64-core.dmg' },
     ],
   },
   {
@@ -32,7 +32,7 @@ export const PLATFORMS: PlatformGroup[] = [
     os: 'Windows',
     mark: 'Ｗ',
     subs: [
-      { name: 'Windows 10 / 11 · x86_64', pkg: 'EXE 安装程序 · x64', min: 'Win10 / 11 64 位', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-Windows-x86_64-core-setup.exe' },
+      { name: 'Windows 10 / 11 · x86_64', pkg: 'EXE 安装程序 · x64 · 上一版 v0.99.20260925', min: 'Win10 / 11 64 位', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-Windows-x86_64-core-setup.exe' },
     ],
   },
   {
@@ -40,8 +40,8 @@ export const PLATFORMS: PlatformGroup[] = [
     os: 'Linux',
     mark: 'Ｌ',
     subs: [
-      { name: 'Ubuntu', pkg: 'AppImage / DEB', min: 'Ubuntu 24.04+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-Linux-x86_64-core.AppImage' },
-      { name: 'Arch / Omarchy', pkg: 'AppImage · x86_64（Arch/Omarchy 实测）', min: 'Arch 滚动版', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-Linux-x86_64-core.AppImage' },
+      { name: 'Ubuntu', pkg: 'AppImage · 上一版 v0.99.20260925', min: 'Ubuntu 24.04+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-Linux-x86_64-core.AppImage' },
+      { name: 'Arch / Omarchy', pkg: 'AppImage · x86_64 · 上一版 v0.99.20260925（Arch/Omarchy 实测）', min: 'Arch 滚动版', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-Linux-x86_64-core.AppImage' },
     ],
   },
 ]
