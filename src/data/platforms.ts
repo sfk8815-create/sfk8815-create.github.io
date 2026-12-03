@@ -27,7 +27,7 @@ export const PLATFORMS: PlatformGroup[] = [
     os: 'macOS',
     mark: 'Ａ',
     subs: [
-      { name: 'Apple Silicon (M 系列)', pkg: 'DMG · arm64 · v0.99.20261202', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261202/AcouScope-0.99.20261202-macOS-arm64-core.dmg', fullUrl: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261202/AcouScope-0.99.20261202-macOS-arm64-full.dmg', current: true },
+      { name: 'Apple Silicon (M 系列)', pkg: 'DMG · arm64 · v0.99.20261203', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261203/AcouScope-0.99.20261203-macOS-arm64-core.dmg', fullUrl: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261203/AcouScope-0.99.20261203-macOS-arm64-full.dmg', current: true },
       { name: 'Intel', pkg: 'DMG · x86_64 · 上一版 v0.99.20260925', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-macOS-x86_64-core.dmg' },
     ],
   },

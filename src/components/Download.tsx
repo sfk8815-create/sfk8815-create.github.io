@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { PLATFORMS } from '../data/platforms'
 import { useHome } from '../i18n/useHome'
 
-const RELEASE = 'https://github.com/sfk8815-create/AcouScope/releases/tag/v0.99.20261202'
+const RELEASE = 'https://github.com/sfk8815-create/AcouScope/releases/tag/v0.99.20261203'
 
 /** 下载区：当前版 core / full 并列；其他平台明示“上一版”；风险与规格集中呈现 */
 export default function Download() {

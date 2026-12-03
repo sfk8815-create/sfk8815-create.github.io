@@ -23,12 +23,13 @@ export interface ChangelogContent {
 export const CHANGELOG: Record<Locale, ChangelogContent> = {
   sc: {
     title: '开发日志',
-    subtitle: 'v0.98 → v0.99 更新要点：九类更新、每条一行，★ 为本版重磅。',
-    version: 'v0.99.20261202',
+    subtitle: 'v0.98 → v0.99 更新要点，★ 为本版重点。',
+    version: 'v0.99.20261203',
     sections: [
       {
         title: '10–12 月新增 —— 多文件测量、可编辑律制、应用内组件',
         items: [
+          { star: true, text: '内置 MCP 服务：AI 客户端可通过 MCP 调用 AcouScope，读取音频信息、批量测量、读回结果；只访问设置中允许的目录。' },
           { star: true, text: '多文件同时测量：一次操作并发测量多段录音，每个文件一行结果，可导出 CSV 并再导入。' },
           { star: true, text: '设置改为独立窗口，新增「组件」页：ffmpeg、llama.cpp、Ollama 和音高模型可在应用内安装（core 包）。' },
           { text: '腔层、滑音回挂、起音检测和往复度计数并入分析流程：音腔与腔格读数由软件本身产出，同一输入与参数下可复算。' },
@@ -124,7 +125,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程质量 —— 面向“可复现”的承诺',
         items: [
-          { text: '自动化测试 4453 项，逐文件隔离回归，保证每次改动可追溯。' },
+          { text: '自动化测试 4457 项，逐文件隔离回归，保证每次改动可追溯。' },
           { text: '冻结守卫：图表结构 / 主题令牌 / 图标资产均有守卫，防止静默回归。' },
           { text: '发布链：许可头、第三方清单、模型来源与校验值齐备。' },
         ],
@@ -133,12 +134,13 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   },
   tc: {
     title: '開發日誌',
-    subtitle: 'v0.98 → v0.99 更新要點：九類更新、每條一行，★ 為本版重磅。',
-    version: 'v0.99.20261202',
+    subtitle: 'v0.98 → v0.99 更新要點，★ 為本版重點。',
+    version: 'v0.99.20261203',
     sections: [
       {
         title: '10–12 月新增 —— 多檔案測量、可編輯律制、應用內元件',
         items: [
+          { star: true, text: '內建 MCP 服務：AI 用戶端可透過 MCP 呼叫 AcouScope，讀取音訊資訊、批次測量、讀回結果；只存取設定中允許的目錄。' },
           { star: true, text: '多檔案同時測量：一次操作並行測量多段錄音，每個檔案一行結果，可匯出 CSV 並再匯入。' },
           { star: true, text: '設定改為獨立視窗，新增「元件」頁：ffmpeg、llama.cpp、Ollama 與音高模型可在應用內安裝（core 包）。' },
           { text: '腔層、滑音回掛、起音偵測與往復度計數併入分析流程：音腔與腔格讀數由軟體本身產出，同一輸入與參數下可重算。' },
@@ -234,7 +236,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '工程品質 —— 面向「可重現」的承諾',
         items: [
-          { text: '自動化測試 4453 項，逐檔案隔離回歸，保證每次改動可追溯。' },
+          { text: '自動化測試 4457 項，逐檔案隔離回歸，保證每次改動可追溯。' },
           { text: '凍結守護：圖表結構 / 主題代幣 / 圖示資產均有守護，防止靜默回歸。' },
           { text: '發布鏈：許可頭、第三方清單、模型來源與校驗值齊備。' },
         ],
@@ -243,12 +245,13 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   },
   en: {
     title: 'Changelog',
-    subtitle: 'v0.98 → v0.99 highlights: nine categories, one line each — ★ marks this release’s headliners.',
-    version: 'v0.99.20261202',
+    subtitle: 'v0.98 → v0.99 highlights. ★ marks the main items of this release.',
+    version: 'v0.99.20261203',
     sections: [
       {
         title: 'Oct–Dec additions — multi-file measurement, editable tunings, in-app components',
         items: [
+          { star: true, text: 'Built-in MCP server: AI clients can call AcouScope over MCP to read audio information, measure files in batch and read results back, limited to the folders you allow.' },
           { star: true, text: 'Multi-file measurement: one action measures several recordings in parallel, one result row per file, with CSV export and re-import.' },
           { star: true, text: 'Settings now open in their own window, with a new Components page: ffmpeg, llama.cpp, Ollama and pitch models can be installed in the app (core build).' },
           { text: 'Cavity layer, glide attachment, onset detection and turn counting are now part of the analysis pipeline: cavity and cavity-type readouts come from the software itself and can be recomputed from the same input and parameters.' },
@@ -344,7 +347,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'Engineering quality — a commitment to reproducibility',
         items: [
-          { text: '4453 automated tests, per-file isolated regression, ensuring every change is traceable.' },
+          { text: '4457 automated tests, per-file isolated regression, ensuring every change is traceable.' },
           { text: 'Freeze guards: chart structure / theme tokens / icon assets all guarded against silent regressions.' },
           { text: 'Release chain: license headers, third-party list, model sources and checksums all in place.' },
         ],
@@ -353,12 +356,13 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   },
   ko: {
     title: '개발 로그',
-    subtitle: 'v0.98 → v0.99 주요 업데이트: 9개 카테고리, 항목당 한 줄 — ★는 이번 릴리스의 헤드라인 항목입니다.',
-    version: 'v0.99.20261202',
+    subtitle: 'v0.98 → v0.99 주요 업데이트. ★는 이번 릴리스의 주요 항목입니다.',
+    version: 'v0.99.20261203',
     sections: [
       {
         title: '10–12월 추가 —— 다중 파일 측정, 편집 가능한 율제, 앱 내 구성요소',
         items: [
+          { star: true, text: 'MCP 서버 내장: AI 클라이언트가 MCP로 AcouScope를 호출해 오디오 정보 읽기, 일괄 측정, 결과 다시 읽기를 할 수 있으며, 설정에서 허용한 폴더만 접근합니다.' },
           { star: true, text: '다중 파일 동시 측정: 한 번의 동작으로 여러 녹음을 병렬 측정하고, 파일마다 결과 한 줄, CSV 내보내기와 다시 불러오기를 지원합니다.' },
           { star: true, text: '설정이 별도 창으로 바뀌고 「구성요소」 페이지가 생겼습니다: ffmpeg, llama.cpp, Ollama, 피치 모델을 앱 안에서 설치할 수 있습니다(core 빌드).' },
           { text: '음강 층, 글라이드 부착, 온셋 검출, 왕복 횟수 계산이 분석 흐름에 포함되었습니다: 음강과 강격 판독값은 소프트웨어 자체가 산출하며 같은 입력과 매개변수로 다시 계산할 수 있습니다.' },
@@ -454,7 +458,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: '엔지니어링 품질 —— “재현 가능”에 대한 약속',
         items: [
-          { text: '자동화 테스트 4453개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
+          { text: '자동화 테스트 4457개, 파일별 격리 회귀로 모든 변경이 추적 가능하도록 보장합니다.' },
           { text: '프리즈 가드: 차트 구조 / 테마 토큰 / 아이콘 자산 모두 가드가 있어 침묵 회귀를 방지합니다.' },
           { text: '릴리스 체인: 라이선스 헤더, 제3자 목록, 모델 출처와 체크섬이 모두 갖춰져 있습니다.' },
         ],
@@ -463,12 +467,13 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
   },
   ja: {
     title: '開発ログ',
-    subtitle: 'v0.98 → v0.99 の主な更新：9カテゴリ、各1行 — ★は本リリースの見出し項目です。',
-    version: 'v0.99.20261202',
+    subtitle: 'v0.98 → v0.99 の主な更新。★ は本リリースの主な項目です。',
+    version: 'v0.99.20261203',
     sections: [
       {
         title: '10〜12月の追加 —— 複数ファイル測定、編集できる律、アプリ内コンポーネント',
         items: [
+          { star: true, text: 'MCP サーバーを内蔵：AI クライアントが MCP 経由で AcouScope を呼び出し、音声情報の取得、一括測定、結果の読み戻しができます。アクセスは設定で許可したフォルダに限られます。' },
           { star: true, text: '複数ファイルの同時測定：1回の操作で複数の録音を並列に測定し、ファイルごとに結果を1行表示。CSVの書き出しと再読み込みに対応します。' },
           { star: true, text: '設定が独立したウィンドウになり、「コンポーネント」ページを追加：ffmpeg、llama.cpp、Ollama、ピッチモデルをアプリ内でインストールできます（coreビルド）。' },
           { text: '腔層、グリッサンド付着、オンセット検出、往復回数のカウントが解析フローに加わりました：音腔と腔格の読み取りはソフトウェア自身が出力し、同じ入力とパラメータで再計算できます。' },
@@ -564,7 +569,7 @@ export const CHANGELOG: Record<Locale, ChangelogContent> = {
       {
         title: 'エンジニアリング品質 —— 「再現可能」への約束',
         items: [
-          { text: '自動化テスト 4453 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
+          { text: '自動化テスト 4457 件、ファイル単位の隔離リグレッションで、すべての変更が追跡可能であることを保証。' },
           { text: 'フリーズガード：チャート構造 / テーマトークン / アイコンアセットすべてにガードを設け、サイレントリグレッションを防止。' },
           { text: 'リリースチェーン：ライセンスヘッダー、サードパーティリスト、モデルの出所とチェックサムがすべて整っている。' },
         ],
