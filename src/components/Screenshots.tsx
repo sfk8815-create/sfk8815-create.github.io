@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
+import { useHome } from '../i18n/useHome'
 
 // 0.99 全新「三栏工作台」+ 真实界面截图（点击可放大）—— 文案走 i18n
 export default function Screenshots() {
   const { t } = useI18n()
   const tr = t.screenshots
+  const h = useHome()
   const [open, setOpen] = useState<number | null>(null)
 
   const close = useCallback(() => setOpen(null), [])
@@ -29,9 +31,9 @@ export default function Screenshots() {
     <section className="relative py-12 sm:py-16">
       <div className="container-content">
         <div className="max-w-2xl">
-          <p className="eyebrow">{tr.eyebrow}</p>
-          <h2 className="section-title mt-4">{tr.title}</h2>
-          <p className="mt-5 text-lg text-muted">{tr.subtitle}</p>
+          <p className="eyebrow">{h.workspace.eyebrow}</p>
+          <h2 className="section-title mt-4">{h.workspace.title}</h2>
+          <p className="mt-5 text-lg text-muted">{h.workspace.sub}</p>
         </div>
 
         {/* 三栏工作台说明 */}

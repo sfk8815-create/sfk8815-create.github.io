@@ -1,4 +1,5 @@
 import { useI18n } from '../i18n'
+import { useHome } from '../i18n/useHome'
 import Aurora from './bits/Aurora'
 import BlurText from './bits/BlurText'
 import TiltedCard from './bits/TiltedCard'
@@ -7,6 +8,7 @@ import { scrollToId } from '../utils/scroll'
 
 export default function Hero() {
   const { t, locale } = useI18n()
+  const h = useHome()
   const isZh = locale === 'sc' || locale === 'tc'
 
   return (
@@ -21,58 +23,50 @@ export default function Hero() {
       <div className="container-content relative z-10 grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
         {/* 左列：文案 */}
         <div>
-          <div className="inline-flex items-center gap-2 rounded-full border border-raised bg-surface/70 px-4 py-1.5 text-xs text-muted backdrop-blur">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan/70" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-cyan" />
-            </span>
-            {t.hero.badge}
-          </div>
+          <p className="eyebrow">{h.hero.eyebrow}</p>
 
           <BlurText
-            as="p"
-            text={t.hero.slogan}
-            charDelay={18}
+            as="h1"
+            text={h.hero.title}
+            charDelay={26}
             className={`mt-6 block font-display font-bold text-textured ${
-              isZh
-                ? 'whitespace-nowrap text-2xl leading-tight sm:text-3xl'
-                : 'text-4xl leading-[1.05] sm:text-6xl'
+              isZh ? 'text-4xl leading-tight sm:text-5xl lg:text-[3.4rem]' : 'text-4xl leading-[1.05] sm:text-6xl'
             }`}
           />
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            {t.hero.subtitle}
+          <p className={`mt-5 font-display text-muted ${isZh ? 'text-lg tracking-[0.2em] sm:text-xl' : 'text-lg italic sm:text-xl'}`}>
+            {h.hero.motto}
           </p>
 
-          <div className="mt-9 flex flex-wrap items-center gap-4">
-            <CtaButton>{t.hero.cta1}</CtaButton>
+          <p className="mt-8 max-w-lg text-base leading-relaxed text-muted sm:text-lg">
+            {h.hero.sub}
+          </p>
+
+          <div className="mt-10 flex flex-wrap items-center gap-4">
+            <CtaButton>{h.hero.primary}</CtaButton>
             <button
               type="button"
-              onClick={() => scrollToId('features')}
+              onClick={() => scrollToId('product')}
               className="group inline-flex items-center gap-2 rounded-2xl border border-raised px-6 py-3.5 text-sm font-medium text-muted transition hover:border-cyan/40 hover:text-textured"
             >
-              {t.hero.cta2}
+              {h.hero.secondary}
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="transition group-hover:translate-y-0.5">
                 <path d="M12 5v14m0 0l-5-5m5 5l5-5" />
               </svg>
             </button>
+          </div>
+
+          <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-faint">
+            <span className="font-mono">{h.hero.meta}</span>
+            <span className="h-3 w-px bg-faint/30" aria-hidden="true" />
             <a
               href="https://github.com/sfk8815-create/AcouScope"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-2 rounded-2xl border border-raised px-6 py-3.5 text-sm font-medium text-muted transition hover:border-cyan/40 hover:text-textured"
+              className="underline-offset-4 transition hover:text-cyan hover:underline"
             >
-              {t.hero.github}
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="transition group-hover:translate-x-0.5">
-                <path d="M5 12h14m0 0l-5-5m5 5l-5 5" />
-              </svg>
+              {h.hero.github} ↗
             </a>
-          </div>
-
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-faint">
-            <span className="font-mono">{t.hero.version}</span>
-            <span className="h-3 w-px bg-faint/30" aria-hidden="true" />
-            <span>{t.hero.chip}</span>
           </div>
         </div>
 
@@ -108,13 +102,6 @@ export default function Hero() {
             </div>
           </TiltedCard>
 
-          {/* 悬浮角标徽章 */}
-          <div className="absolute -right-4 -top-4 flex h-16 w-16 animate-float items-center justify-center rounded-2xl border border-raised bg-surface/90 text-center shadow-xl backdrop-blur sm:-right-6">
-            <div className="flex flex-col items-center leading-tight">
-              <span className="font-display text-lg font-bold text-cyan">3</span>
-              <span className="px-1 text-[9px] text-muted">{t.charts.pitchEng}</span>
-            </div>
-          </div>
         </div>
       </div>
     </section>

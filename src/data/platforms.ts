@@ -8,6 +8,10 @@ export interface SubPlatform {
   pkg: string
   min: string
   url: string
+  /** full 包（含 FFmpeg 与本机 AI）；仅当前版提供 */
+  fullUrl?: string
+  /** 是否为当前版本（其余为上一版） */
+  current?: boolean
 }
 
 export interface PlatformGroup {
@@ -23,7 +27,7 @@ export const PLATFORMS: PlatformGroup[] = [
     os: 'macOS',
     mark: 'Ａ',
     subs: [
-      { name: 'Apple Silicon (M 系列)', pkg: 'DMG · arm64 · v0.99.20261202', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261202/AcouScope-0.99.20261202-macOS-arm64-core.dmg' },
+      { name: 'Apple Silicon (M 系列)', pkg: 'DMG · arm64 · v0.99.20261202', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261202/AcouScope-0.99.20261202-macOS-arm64-core.dmg', fullUrl: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20261202/AcouScope-0.99.20261202-macOS-arm64-full.dmg', current: true },
       { name: 'Intel', pkg: 'DMG · x86_64 · 上一版 v0.99.20260925', min: 'macOS 12+', url: 'https://github.com/sfk8815-create/AcouScope/releases/download/v0.99.20260925/AcouScope-0.99.20260925-macOS-x86_64-core.dmg' },
     ],
   },

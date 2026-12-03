@@ -2,12 +2,11 @@ import { BrowserRouter, HashRouter, Routes, Route, useParams } from 'react-route
 import Nav from './components/Nav'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
-import StatsBanner from './components/StatsBanner'
-import Product from './components/Product'
+import Statement from './components/Statement'
 import PitchEngines from './components/PitchEngines'
 import Download from './components/Download'
-import Charts from './charts/Charts'
 import Features from './components/Features'
+import { useHome } from './i18n/useHome'
 import Screenshots from './components/Screenshots'
 import Vision from './components/Vision'
 import CTA from './components/CTA'
@@ -16,17 +15,20 @@ import ChangelogPage from './components/ChangelogPage'
 import HelpPage from './components/HelpPage'
 
 // AcouScope 主页面（默认展示，路由 `/`）
+// 叙事：主视觉 → 理念 → 原创 → 工作台 → 音高 → 标准 → 智能 → 细节 → 获取与规格 → 出处 → 结尾
 function AcouScopeHome() {
+  const h = useHome()
   return (
     <main>
       <Hero />
-      <StatsBanner />
-      <Product />
-      <PitchEngines />
+      <Statement id="product" pillar={h.philosophy} />
+      <Statement pillar={h.craft} align="right" />
       <Screenshots />
-      <Download />
-      <Charts />
+      <PitchEngines />
+      <Statement pillar={h.standards} />
+      <Statement pillar={h.intelligence} align="right" />
       <Features />
+      <Download />
       <Vision />
       <CTA />
     </main>

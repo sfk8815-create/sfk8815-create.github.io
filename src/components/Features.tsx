@@ -1,18 +1,21 @@
 import { useI18n } from '../i18n'
+import { useHome } from '../i18n/useHome'
 import SpotlightCard from './bits/SpotlightCard'
 
 export default function Features() {
   const { t } = useI18n()
-  const items = t.features.items
+  const h = useHome()
+  // 前两项（音高引擎、三栏工作台）已在上方专区展示，此处只列其余细节
+  const items = t.features.items.slice(2)
 
   return (
     <section id="features" className="relative py-12 sm:py-16">
       <div className="container-content">
         {/* 区块标题 */}
         <div className="max-w-2xl">
-          <p className="eyebrow">{t.features.eyebrow}</p>
-          <h2 className="section-title mt-4">{t.features.title}</h2>
-          <p className="mt-5 text-lg leading-relaxed text-muted">{t.features.desc}</p>
+          <p className="eyebrow">{h.details.eyebrow}</p>
+          <h2 className="section-title mt-4">{h.details.title}</h2>
+          <p className="mt-5 text-lg leading-relaxed text-muted">{h.details.sub}</p>
         </div>
 
         {/* 特性网格（均等，无大卡空洞） */}

@@ -1,9 +1,11 @@
 import { useI18n } from '../i18n'
+import { useHome } from '../i18n/useHome'
 import BlurText from './bits/BlurText'
 import Aurora from './bits/Aurora'
 
 export default function Vision() {
   const { t } = useI18n()
+  const h = useHome()
 
   return (
     <section id="vision" className="relative overflow-hidden border-y border-raised/60 py-12 sm:py-16">
@@ -32,8 +34,8 @@ export default function Vision() {
 
         {/* 右：愿景文案 */}
         <div>
-          <p className="eyebrow">{t.vision.eyebrow}</p>
-          <h2 className="section-title mt-4">{t.vision.title}</h2>
+          <p className="eyebrow">{h.origin.eyebrow}</p>
+          <h2 className="section-title mt-4">{h.origin.title}</h2>
 
           <div className="mt-8 border-l-2 border-cyan/60 pl-6">
             <BlurText
@@ -45,8 +47,8 @@ export default function Vision() {
           </div>
 
           <div className="mt-8 space-y-4 text-base leading-relaxed text-muted">
-            <p>{t.vision.bodyTop}</p>
-            <p>{t.vision.bodyBottom}</p>
+            <p>{h.origin.body}</p>
+            <p className="text-sm text-faint">{h.origin.dedication}</p>
           </div>
         </div>
       </div>
