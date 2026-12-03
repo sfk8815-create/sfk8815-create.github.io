@@ -1,12 +1,10 @@
-import { useI18n } from '../i18n'
 import { useHome } from '../i18n/useHome'
 import SpotlightCard from './bits/SpotlightCard'
 
 export default function Features() {
-  const { t } = useI18n()
   const h = useHome()
-  // 前两项（音高引擎、三栏工作台）已在上方专区展示，此处只列其余细节
-  const items = t.features.items.slice(2)
+  // 只列上方各专区未讲到的日常细节（不重复理念、原创、标准、智能）
+  const items = h.details.items
 
   return (
     <section id="features" className="relative py-12 sm:py-16">
@@ -21,16 +19,11 @@ export default function Features() {
         {/* 特性网格（均等，无大卡空洞） */}
         <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item, i) => (
-            <SpotlightCard key={item.tag}>
+            <SpotlightCard key={item.title}>
               <div className="card-hover group flex h-full flex-col rounded-2xl border border-raised bg-surface/70 p-7 backdrop-blur">
-                <div className="flex items-center justify-between">
-                  <span className="grid h-11 w-11 place-items-center rounded-xl border border-raised bg-ink/60 text-cyan transition group-hover:border-cyan/50">
-                    {ICONS[i % ICONS.length]}
-                  </span>
-                  <span className="font-mono text-[11px] uppercase tracking-widest text-faint">
-                    {item.tag}
-                  </span>
-                </div>
+                <span className="grid h-11 w-11 place-items-center rounded-xl border border-raised bg-ink/60 text-cyan transition group-hover:border-cyan/50">
+                  {ICONS[i % ICONS.length]}
+                </span>
                 <h3 className="mt-6 font-display text-xl font-semibold text-textured">
                   {item.title}
                 </h3>

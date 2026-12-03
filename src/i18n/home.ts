@@ -17,7 +17,7 @@ export interface HomeCopy {
   engines: { eyebrow: string; title: string; sub: string; items: { name: string; kind: string; fit: string }[] }
   standards: Pillar
   intelligence: Pillar
-  details: { eyebrow: string; title: string; sub: string }
+  details: { eyebrow: string; title: string; sub: string; items: { title: string; desc: string }[] }
   download: {
     eyebrow: string; title: string; sub: string
     current: string; core: string; coreNote: string; full: string; fullNote: string
@@ -25,7 +25,7 @@ export interface HomeCopy {
     firstOpen: string; verify: string; help: string
   }
   specs: { title: string; rows: { k: string; v: string }[] }
-  origin: { eyebrow: string; title: string; body: string; dedication: string }
+  origin: { eyebrow: string; title: string; body: string }
   closing: { title: string; sub: string; button: string }
 }
 
@@ -87,6 +87,14 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'DETAILS · 细节',
       title: '为日常研究而设的细节。',
       sub: '播放、批量测量、律制网格、报告导出，皆在同一工作台中。',
+      items: [
+        { title: '变速播放', desc: '播放速度可调，细处可以慢听。' },
+        { title: '批量测量', desc: '多个文件一次测量，结果逐行导出为 CSV，并可读回。' },
+        { title: '律制网格', desc: '按律制模板绘制音级网格，模板可自行建立。' },
+        { title: '出版级出图', desc: 'SVG、PDF、PNG，分辨率可调；论文图预设为 300 dpi 位图与矢量 PDF。' },
+        { title: '分析报告', desc: '分析结果可导出为 PDF 或 HTML 报告。' },
+        { title: '界面与配色', desc: '九套配色；简体中文、繁體中文、English 三种界面语言。' },
+      ],
     },
     download: {
       eyebrow: 'DOWNLOAD',
@@ -99,7 +107,7 @@ export const HOME: Record<Locale, HomeCopy> = {
       fullNote: '约 628 MB · 含 FFmpeg 与本机 AI',
       previousTitle: `其他平台 · 上一版 ${PREV}`,
       previousBtn: '下载上一版',
-      firstOpen: '本版未经 Apple 公证。首次打开时，请在应用图标上右键选择“打开”，此后双击即可。',
+      firstOpen: '首次打开时，请在应用图标上右键选择“打开”，此后双击即可。',
       verify: '每个安装包均附 SHA-256 校验值，见 GitHub Release 页。',
       help: '安装与常见问题',
     },
@@ -122,7 +130,6 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'ORIGIN · 出处',
       title: '出自西南大学音乐声学实验室。',
       body: '缙云声智是西南大学音乐声学实验室的应用成果品牌，研究横跨音乐声学、音乐科技与数字人文。音析是我们为音乐与声音研究写下的工具，愿它走进更多录音，走近更多传统。',
-      dedication: '谨以此软件，献给韩宝强教授。',
     },
     closing: { title: '开始测量。', sub: '测度其所鸣，留证其所存。', button: '获取 AcouScope' },
   },
@@ -181,6 +188,14 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'DETAILS · 細節',
       title: '為日常研究而設的細節。',
       sub: '播放、批次測量、律制網格、報告匯出，皆在同一工作台中。',
+      items: [
+        { title: '變速播放', desc: '播放速度可調，細處可以慢聽。' },
+        { title: '批次測量', desc: '多個檔案一次測量，結果逐列匯出為 CSV，並可讀回。' },
+        { title: '律制網格', desc: '依律制模板繪製音級網格，模板可自行建立。' },
+        { title: '出版級出圖', desc: 'SVG、PDF、PNG，解析度可調；論文圖預設為 300 dpi 點陣圖與向量 PDF。' },
+        { title: '分析報告', desc: '分析結果可匯出為 PDF 或 HTML 報告。' },
+        { title: '介面與配色', desc: '九套配色；简体中文、繁體中文、English 三種介面語言。' },
+      ],
     },
     download: {
       eyebrow: 'DOWNLOAD',
@@ -193,7 +208,7 @@ export const HOME: Record<Locale, HomeCopy> = {
       fullNote: '約 628 MB · 含 FFmpeg 與本機 AI',
       previousTitle: `其他平台 · 上一版 ${PREV}`,
       previousBtn: '下載上一版',
-      firstOpen: '本版未經 Apple 公證。首次開啟時，請在應用程式圖示上按右鍵選擇「開啟」，此後雙擊即可。',
+      firstOpen: '首次開啟時，請在應用程式圖示上按右鍵選擇「開啟」，此後雙擊即可。',
       verify: '每個安裝檔均附 SHA-256 校驗值，見 GitHub Release 頁。',
       help: '安裝與常見問題',
     },
@@ -216,7 +231,6 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'ORIGIN · 出處',
       title: '出自西南大學音樂聲學實驗室。',
       body: '縉雲聲智是西南大學音樂聲學實驗室的應用成果品牌，研究橫跨音樂聲學、音樂科技與數位人文。音析是我們為音樂與聲音研究寫下的工具，願它走進更多錄音，走近更多傳統。',
-      dedication: '謹以此軟體，獻給韓寶強教授。',
     },
     closing: { title: '開始測量。', sub: '測度其所鳴，留證其所存。', button: '取得 AcouScope' },
   },
@@ -275,6 +289,14 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'DETAILS',
       title: 'Details for everyday research.',
       sub: 'Playback, batch measurement, tuning grids and report export, all in the same workspace.',
+      items: [
+        { title: 'Variable-speed playback', desc: 'Slow a passage down and listen closely.' },
+        { title: 'Batch measurement', desc: 'Measure many files at once; one CSV row per file, readable back in.' },
+        { title: 'Tuning grids', desc: 'Draw a scale-degree grid from a tuning template you can build yourself.' },
+        { title: 'Publication figures', desc: 'SVG, PDF and PNG at adjustable resolution; paper presets at 300 dpi plus vector PDF.' },
+        { title: 'Analysis reports', desc: 'Export results as a PDF or HTML report.' },
+        { title: 'Interface and themes', desc: 'Nine colour themes; Simplified Chinese, Traditional Chinese and English.' },
+      ],
     },
     download: {
       eyebrow: 'DOWNLOAD',
@@ -287,7 +309,7 @@ export const HOME: Record<Locale, HomeCopy> = {
       fullNote: 'about 628 MB · with FFmpeg and local AI',
       previousTitle: `Other platforms · previous version ${PREV}`,
       previousBtn: 'Download previous version',
-      firstOpen: 'This release is not notarized by Apple. On first launch, right-click the app icon and choose Open; after that it opens normally.',
+      firstOpen: 'On first launch, right-click the app icon and choose Open; after that it opens normally.',
       verify: 'Every installer ships with a SHA-256 checksum on the GitHub Release page.',
       help: 'Installation and FAQ',
     },
@@ -310,7 +332,6 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'ORIGIN',
       title: 'From the Music Acoustics Laboratory, Southwest University.',
       body: 'Jinyun SonicAI is the applied-research brand of the Music Acoustics Laboratory at Southwest University, working across musical acoustics, music technology and the digital humanities. AcouScope is the instrument we built for the study of music and sound. We hope it reaches many more recordings, and many more traditions.',
-      dedication: 'Dedicated to Professor Han Baoqiang.',
     },
     closing: { title: 'Begin measuring.', sub: 'Measure why it sounds, preserve why it endures.', button: 'Get AcouScope' },
   },
@@ -369,6 +390,14 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'DETAILS · 세부',
       title: '일상의 연구를 위한 세부.',
       sub: '재생, 일괄 측정, 음률 격자, 보고서 내보내기가 모두 같은 워크스페이스 안에 있습니다.',
+      items: [
+        { title: '속도 조절 재생', desc: '재생 속도를 바꿔 세밀한 부분을 천천히 들을 수 있습니다.' },
+        { title: '일괄 측정', desc: '여러 파일을 한 번에 측정하고, 파일마다 한 행씩 CSV로 내보내고 다시 읽습니다.' },
+        { title: '음률 격자', desc: '음률 템플릿으로 음계 격자를 그리며, 템플릿은 직접 만들 수 있습니다.' },
+        { title: '출판용 그림', desc: 'SVG, PDF, PNG와 해상도 조절. 논문용 프리셋은 300 dpi 비트맵과 벡터 PDF입니다.' },
+        { title: '분석 보고서', desc: '분석 결과를 PDF 또는 HTML 보고서로 내보냅니다.' },
+        { title: '인터페이스와 테마', desc: '색상 테마 9종, 중국어 간체·번체와 영어 인터페이스.' },
+      ],
     },
     download: {
       eyebrow: 'DOWNLOAD',
@@ -381,7 +410,7 @@ export const HOME: Record<Locale, HomeCopy> = {
       fullNote: '약 628 MB · FFmpeg와 로컬 AI 포함',
       previousTitle: `기타 플랫폼 · 이전 버전 ${PREV}`,
       previousBtn: '이전 버전 받기',
-      firstOpen: '이 버전은 Apple 공증을 받지 않았습니다. 처음 실행할 때 앱 아이콘을 오른쪽 클릭해 "열기"를 선택하면, 이후에는 정상적으로 열립니다.',
+      firstOpen: '처음 실행할 때 앱 아이콘을 오른쪽 클릭해 "열기"를 선택하면, 이후에는 정상적으로 열립니다.',
       verify: '모든 설치 파일의 SHA-256 체크섬은 GitHub Release 페이지에 있습니다.',
       help: '설치 및 자주 묻는 질문',
     },
@@ -404,7 +433,6 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'ORIGIN · 출처',
       title: '서남대학교 음악음향연구실에서.',
       body: 'Jinyun SonicAI는 서남대학교 음악음향연구실의 응용 연구 브랜드로, 음악 음향학, 음악 기술, 디지털 인문학을 넘나듭니다. AcouScope는 음악과 소리 연구를 위해 우리가 만든 도구입니다. 더 많은 녹음, 더 많은 전통에 닿기를 바랍니다.',
-      dedication: '한바오창(韓寶強) 교수님께 이 소프트웨어를 바칩니다.',
     },
     closing: { title: '측정을 시작하십시오.', sub: '울림을 재고, 증거를 남긴다.', button: 'AcouScope 받기' },
   },
@@ -463,6 +491,14 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'DETAILS · ディテール',
       title: '日々の研究のためのディテール。',
       sub: '再生、一括測定、音律グリッド、レポート書き出しまで、同じワークスペースの中に。',
+      items: [
+        { title: '速度可変の再生', desc: '再生速度を変え、細部をゆっくり聴けます。' },
+        { title: '一括測定', desc: '複数のファイルをまとめて測定し、1ファイル1行の CSV として書き出し、読み戻せます。' },
+        { title: '音律グリッド', desc: '音律テンプレートから音階のグリッドを描きます。テンプレートは自作できます。' },
+        { title: '出版品質の図', desc: 'SVG・PDF・PNG、解像度は調整可能。論文用プリセットは 300 dpi のビットマップとベクター PDF。' },
+        { title: '分析レポート', desc: '分析結果を PDF または HTML のレポートとして書き出せます。' },
+        { title: 'インターフェースとテーマ', desc: '9 種類の配色。中国語簡体字・繁体字と英語のインターフェース。' },
+      ],
     },
     download: {
       eyebrow: 'DOWNLOAD',
@@ -475,7 +511,7 @@ export const HOME: Record<Locale, HomeCopy> = {
       fullNote: '約 628 MB · FFmpeg とローカル AI を同梱',
       previousTitle: `その他のプラットフォーム · 前バージョン ${PREV}`,
       previousBtn: '前バージョンを入手',
-      firstOpen: '本バージョンは Apple の公証を受けていません。初回はアプリのアイコンを右クリックして「開く」を選んでください。以後は通常どおり開けます。',
+      firstOpen: '初回はアプリのアイコンを右クリックして「開く」を選んでください。以後は通常どおり開けます。',
       verify: 'すべてのインストーラの SHA-256 チェックサムは GitHub Release ページに掲載しています。',
       help: 'インストールとよくある質問',
     },
@@ -498,7 +534,6 @@ export const HOME: Record<Locale, HomeCopy> = {
       eyebrow: 'ORIGIN · 由来',
       title: '西南大学 音楽音響研究室から。',
       body: 'Jinyun SonicAI は西南大学音楽音響研究室の応用研究ブランドで、音楽音響学、音楽テクノロジー、デジタル人文学を横断しています。AcouScope は、音楽と音の研究のために私たちが作った道具です。より多くの録音へ、より多くの伝統へ届くことを願っています。',
-      dedication: '本ソフトウェアを韓宝強教授に捧げます。',
     },
     closing: { title: '測定を、はじめよう。', sub: '鳴るものを測り、残すものを証す。', button: 'AcouScope を入手' },
   },

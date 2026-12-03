@@ -48,7 +48,6 @@ export default function Vision() {
 
           <div className="mt-8 space-y-4 text-base leading-relaxed text-muted">
             <p>{h.origin.body}</p>
-            <p className="text-sm text-faint">{h.origin.dedication}</p>
           </div>
         </div>
       </div>
